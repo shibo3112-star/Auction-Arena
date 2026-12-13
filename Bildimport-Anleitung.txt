@@ -1,0 +1,10 @@
+1. App-Dateien wie bisher hochladen. Bestehende Bilder nicht löschen.
+2. Auf GitHub Add file > Create new file: .github/workflows/bildimport.yml
+   Inhalt der mitgelieferten YAML-Datei einfügen und committen.
+3. Actions > Auction Arena Bildimport > Run workflow > suchen.
+4. Bildvorschlaege.csv herunterladen, Vorschläge prüfen, Freigabe auf ja setzen,
+   CSV mit Semikolon-Trennung und UTF-8 speichern und wieder hochladen.
+5. Actions > Auction Arena Bildimport > Run workflow > importieren.
+6. Settings > Pages: gegebenenfalls Deployment manuell neu auslösen, da Bot-Commits
+   nicht automatisch einen Pages-Build auslösen. Alternativ README manuell ändern.
+Bildnachweise: bildnachweise.html. Fehlende Bilder behalten den bisherigen Platzhalter.

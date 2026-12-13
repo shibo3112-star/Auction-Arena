@@ -875,7 +875,8 @@ window.DEFAULT_CATEGORIES = [
         "current": true,
         "image": "images/0-79-pascal-siakam.jpg"
       }
-    ]
+    ],
+    "goal": "Wer hat die bessere Starting Five?"
   },
   {
     "name": "Fußball All-Time",
@@ -1594,7 +1595,8 @@ window.DEFAULT_CATEGORIES = [
         ],
         "image": "images/1-71-gerd-muller.jpg"
       }
-    ]
+    ],
+    "goal": "Wer hat die bessere Starting Eleven?"
   },
   {
     "name": "Anime Battle",
@@ -2709,7 +2711,8 @@ window.DEFAULT_CATEGORIES = [
       "JoJo's Bizarre Adventure",
       "Jujutsu Kaisen",
       "Hunter × Hunter"
-    ]
+    ],
+    "goal": "Welches Anime-Team würde im Kampf gewinnen?"
   },
   {
     "name": "Pokémon",
@@ -2978,7 +2981,8 @@ window.DEFAULT_CATEGORIES = [
         "score": 88,
         "image": "images/3-41-weavile.jpg"
       }
-    ]
+    ],
+    "goal": "Welches Pokémon-Team gewinnt den Kampf?"
   },
   {
     "name": "Superhelden",
@@ -3197,7 +3201,8 @@ window.DEFAULT_CATEGORIES = [
         "score": 87,
         "image": "images/4-33-cyclops.jpg"
       }
-    ]
+    ],
+    "goal": "Welches Superheldenteam gewinnt den Kampf?"
   },
   {
     "name": "Musik",
@@ -4039,7 +4044,8 @@ window.DEFAULT_CATEGORIES = [
       "US-Rap",
       "R&B",
       "Pop"
-    ]
+    ],
+    "goal": "Wer produziert das bessere Album?"
   },
   {
     "name": "Deutschrap",
@@ -4270,1174 +4276,115 @@ window.DEFAULT_CATEGORIES = [
         "group": "Deutschrap",
         "image": "images/reezy.jpg"
       }
-    ]
+    ],
+    "goal": "Wer produziert das bessere Rap-Album?"
   },
   {
-    "name": "Celebritys",
-    "icon": "⭐",
+    "name": "Schauspieler",
+    "icon": "🎬",
     "size": 5,
     "roles": [
-      "Schauspiel",
-      "Mode",
-      "Regie",
-      "Bekanntheit",
-      "Lyrics",
-      "Flow",
-      "Technik",
-      "Hits",
-      "Produktion",
-      "Gesang",
-      "Songwriting",
-      "Performance",
-      "Instrumente"
+      "Schauspiel"
     ],
     "pool": [
       {
         "name": "Leonardo DiCaprio",
         "role": "Schauspiel",
         "score": 82,
-        "image": "images/new-leonardo-dicaprio.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-leonardo-dicaprio.jpg"
       },
       {
         "name": "Brad Pitt",
         "role": "Schauspiel",
         "score": 98,
-        "image": "images/new-brad-pitt.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-brad-pitt.jpg"
       },
       {
         "name": "Tom Cruise",
         "role": "Schauspiel",
         "score": 89,
-        "image": "images/new-tom-cruise.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-tom-cruise.jpg"
       },
       {
         "name": "Zendaya",
         "role": "Schauspiel",
         "score": 93,
-        "image": "images/new-zendaya.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-zendaya.jpg"
       },
       {
         "name": "Margot Robbie",
         "role": "Schauspiel",
         "score": 89,
-        "image": "images/new-margot-robbie.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-margot-robbie.jpg"
       },
       {
         "name": "Denzel Washington",
         "role": "Schauspiel",
         "score": 83,
-        "image": "images/new-denzel-washington.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-denzel-washington.jpg"
       },
       {
         "name": "Keanu Reeves",
         "role": "Schauspiel",
         "score": 85,
-        "image": "images/new-keanu-reeves.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-keanu-reeves.jpg"
       },
       {
         "name": "Jackie Chan",
         "role": "Schauspiel",
         "score": 91,
-        "image": "images/new-jackie-chan.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-jackie-chan.jpg"
       },
       {
         "name": "Ryan Gosling",
         "role": "Schauspiel",
         "score": 82,
-        "image": "images/new-ryan-gosling.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-ryan-gosling.jpg"
       },
       {
         "name": "Emma Stone",
         "role": "Schauspiel",
         "score": 87,
-        "image": "images/new-emma-stone.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-emma-stone.jpg"
       },
       {
         "name": "Scarlett Johansson",
         "role": "Schauspiel",
         "score": 85,
-        "image": "images/new-scarlett-johansson.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-scarlett-johansson.jpg"
       },
       {
         "name": "Will Smith",
         "role": "Schauspiel",
         "score": 84,
-        "image": "images/new-will-smith.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-will-smith.jpg"
       },
       {
         "name": "Samuel L. Jackson",
         "role": "Schauspiel",
         "score": 98,
-        "image": "images/new-samuel-l-jackson.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-samuel-l-jackson.jpg"
       },
       {
         "name": "Robert De Niro",
         "role": "Schauspiel",
         "score": 85,
-        "image": "images/new-robert-de-niro.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-robert-de-niro.jpg"
       },
       {
         "name": "Al Pacino",
         "role": "Schauspiel",
         "score": 87,
-        "image": "images/new-al-pacino.jpg",
-        "group": "Schauspieler"
+        "image": "images/new-al-pacino.jpg"
       },
       {
         "name": "Johnny Depp",
         "role": "Schauspiel",
         "score": 96,
-        "image": "images/new-johnny-depp.jpg",
-        "group": "Schauspieler"
-      },
-      {
-        "name": "Naomi Campbell",
-        "role": "Mode",
-        "score": 96,
-        "image": "images/new-naomi-campbell.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Bella Hadid",
-        "role": "Mode",
-        "score": 83,
-        "image": "images/new-bella-hadid.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Gigi Hadid",
-        "role": "Mode",
-        "score": 89,
-        "image": "images/new-gigi-hadid.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Kate Moss",
-        "role": "Mode",
-        "score": 95,
-        "image": "images/new-kate-moss.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Adriana Lima",
-        "role": "Mode",
-        "score": 88,
-        "image": "images/new-adriana-lima.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Tyra Banks",
-        "role": "Mode",
-        "score": 93,
-        "image": "images/new-tyra-banks.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Cindy Crawford",
-        "role": "Mode",
-        "score": 87,
-        "image": "images/new-cindy-crawford.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Heidi Klum",
-        "role": "Mode",
-        "score": 90,
-        "image": "images/new-heidi-klum.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Kendall Jenner",
-        "role": "Mode",
-        "score": 84,
-        "image": "images/new-kendall-jenner.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Cara Delevingne",
-        "role": "Mode",
-        "score": 92,
-        "image": "images/new-cara-delevingne.jpg",
-        "group": "Models"
-      },
-      {
-        "name": "Christopher Nolan",
-        "role": "Regie",
-        "score": 82,
-        "image": "images/new-christopher-nolan.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Steven Spielberg",
-        "role": "Regie",
-        "score": 88,
-        "image": "images/new-steven-spielberg.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Martin Scorsese",
-        "role": "Regie",
-        "score": 94,
-        "image": "images/new-martin-scorsese.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Quentin Tarantino",
-        "role": "Regie",
-        "score": 86,
-        "image": "images/new-quentin-tarantino.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "James Cameron",
-        "role": "Regie",
-        "score": 89,
-        "image": "images/new-james-cameron.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Hayao Miyazaki",
-        "role": "Regie",
-        "score": 97,
-        "image": "images/new-hayao-miyazaki.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Wes Anderson",
-        "role": "Regie",
-        "score": 85,
-        "image": "images/new-wes-anderson.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Greta Gerwig",
-        "role": "Regie",
-        "score": 92,
-        "image": "images/new-greta-gerwig.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Denis Villeneuve",
-        "role": "Regie",
-        "score": 86,
-        "image": "images/new-denis-villeneuve.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "Bong Joon-ho",
-        "role": "Regie",
-        "score": 89,
-        "image": "images/new-bong-joon-ho.jpg",
-        "group": "Regisseure"
-      },
-      {
-        "name": "MrBeast",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-0.jpg"
-      },
-      {
-        "name": "Oprah Winfrey",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-1.jpg"
-      },
-      {
-        "name": "Gordon Ramsay",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-2.jpg"
-      },
-      {
-        "name": "David Beckham",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-3.jpg"
-      },
-      {
-        "name": "Cristiano Ronaldo",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-4.jpg"
-      },
-      {
-        "name": "Lionel Messi",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-5.jpg"
-      },
-      {
-        "name": "Kim Kardashian",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-6.jpg"
-      },
-      {
-        "name": "Usain Bolt",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-8.jpg"
-      },
-      {
-        "name": "Serena Williams",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-9.jpg"
-      },
-      {
-        "name": "Elon Musk",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-10.jpg"
-      },
-      {
-        "name": "David Attenborough",
-        "role": "Bekanntheit",
-        "score": 90,
-        "image": "images/celebrity-11.jpg"
-      },
-      {
-        "name": "Tupac",
-        "role": "Lyrics",
-        "score": 98,
-        "image": "images/5-0-tupac.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Nas",
-        "role": "Lyrics",
-        "score": 98,
-        "image": "images/5-1-nas.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Kendrick Lamar",
-        "role": "Lyrics",
-        "score": 98,
-        "image": "images/5-2-kendrick-lamar.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "J. Cole",
-        "role": "Lyrics",
-        "score": 94,
-        "image": "images/5-3-j-cole.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Ice Cube",
-        "role": "Lyrics",
-        "score": 94,
-        "image": "images/5-4-ice-cube.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Pusha T",
-        "role": "Lyrics",
-        "score": 93,
-        "image": "images/5-5-pusha-t.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "DMX",
-        "role": "Lyrics",
-        "score": 93,
-        "image": "images/5-6-dmx.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Lupe Fiasco",
-        "role": "Lyrics",
-        "score": 94,
-        "image": "images/5-7-lupe-fiasco.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "The Notorious B.I.G.",
-        "role": "Flow",
-        "score": 98,
-        "image": "images/5-8-the-notorious-b-i-g.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "André 3000",
-        "role": "Flow",
-        "score": 97,
-        "image": "images/5-9-andre-3000.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Snoop Dogg",
-        "role": "Flow",
-        "score": 93,
-        "image": "images/5-10-snoop-dogg.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Young Thug",
-        "role": "Flow",
-        "score": 92,
-        "image": "images/5-11-young-thug.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "A$AP Rocky",
-        "role": "Flow",
-        "score": 89,
-        "image": "images/5-12-a-ap-rocky.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Method Man",
-        "role": "Flow",
-        "score": 93,
-        "image": "images/5-13-method-man.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "JID",
-        "role": "Flow",
-        "score": 93,
-        "image": "images/5-14-jid.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Future",
-        "role": "Flow",
-        "score": 92,
-        "image": "images/5-15-future.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Eminem",
-        "role": "Technik",
-        "score": 98,
-        "image": "images/5-16-eminem.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Lil Wayne",
-        "role": "Technik",
-        "score": 96,
-        "image": "images/5-17-lil-wayne.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Rakim",
-        "role": "Technik",
-        "score": 96,
-        "image": "images/5-18-rakim.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "MF DOOM",
-        "role": "Technik",
-        "score": 96,
-        "image": "images/5-19-mf-doom.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Big L",
-        "role": "Technik",
-        "score": 94,
-        "image": "images/5-20-big-l.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Busta Rhymes",
-        "role": "Technik",
-        "score": 94,
-        "image": "images/5-21-busta-rhymes.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Nicki Minaj",
-        "role": "Technik",
-        "score": 94,
-        "image": "images/5-22-nicki-minaj.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Big Pun",
-        "role": "Technik",
-        "score": 94,
-        "image": "images/5-23-big-pun.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Denzel Curry",
-        "role": "Technik",
-        "score": 90,
-        "image": "images/5-24-denzel-curry.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Drake",
-        "role": "Hits",
-        "score": 95,
-        "image": "images/5-25-drake.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "50 Cent",
-        "role": "Hits",
-        "score": 92,
-        "image": "images/5-26-50-cent.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Jay-Z",
-        "role": "Hits",
-        "score": 97,
-        "image": "images/5-27-jay-z.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "21 Savage",
-        "role": "Hits",
-        "score": 88,
-        "image": "images/5-28-21-savage.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Kid Cudi",
-        "role": "Hits",
-        "score": 89,
-        "image": "images/5-29-kid-cudi.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Pop Smoke",
-        "role": "Hits",
-        "score": 87,
-        "image": "images/5-30-pop-smoke.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Juice WRLD",
-        "role": "Hits",
-        "score": 91,
-        "image": "images/5-31-juice-wrld.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Lil Uzi Vert",
-        "role": "Hits",
-        "score": 89,
-        "image": "images/5-32-lil-uzi-vert.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Kanye West",
-        "role": "Produktion",
-        "score": 97,
-        "image": "images/5-33-kanye-west.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Dr. Dre",
-        "role": "Produktion",
-        "score": 97,
-        "image": "images/5-34-dr-dre.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Travis Scott",
-        "role": "Produktion",
-        "score": 92,
-        "image": "images/5-35-travis-scott.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Tyler the Creator",
-        "role": "Produktion",
-        "score": 94,
-        "image": "images/5-36-tyler-the-creator.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Missy Elliott",
-        "role": "Produktion",
-        "score": 96,
-        "image": "images/5-37-missy-elliott.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Mac Miller",
-        "role": "Produktion",
-        "score": 91,
-        "image": "images/5-38-mac-miller.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Pharrell Williams",
-        "role": "Produktion",
-        "score": 95,
-        "image": "images/5-39-pharrell-williams.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Lauryn Hill",
-        "role": "Produktion",
-        "score": 97,
-        "image": "images/5-40-lauryn-hill.jpg",
-        "group": "US-Rap"
-      },
-      {
-        "name": "Whitney Houston",
-        "role": "Gesang",
-        "score": 99,
-        "image": "images/7-0-whitney-houston.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Aretha Franklin",
-        "role": "Gesang",
-        "score": 99,
-        "image": "images/7-1-aretha-franklin.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Mariah Carey",
-        "role": "Gesang",
-        "score": 98,
-        "image": "images/7-2-mariah-carey.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Céline Dion",
-        "role": "Gesang",
-        "score": 97,
-        "image": "images/7-3-celine-dion.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Adele",
-        "role": "Gesang",
-        "score": 95,
-        "image": "images/7-4-adele.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Amy Winehouse",
-        "role": "Gesang",
-        "score": 96,
-        "image": "images/7-5-amy-winehouse.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Stevie Wonder",
-        "role": "Gesang",
-        "score": 98,
-        "image": "images/7-6-stevie-wonder.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Frank Sinatra",
-        "role": "Gesang",
-        "score": 97,
-        "image": "images/7-7-frank-sinatra.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Freddie Mercury",
-        "role": "Gesang",
-        "score": 99,
-        "image": "images/7-8-freddie-mercury.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "John Lennon",
-        "role": "Songwriting",
-        "score": 98,
-        "image": "images/7-10-john-lennon.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Paul McCartney",
-        "role": "Songwriting",
-        "score": 98,
-        "image": "images/7-11-paul-mccartney.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Taylor Swift",
-        "role": "Songwriting",
-        "score": 95,
-        "image": "images/7-12-taylor-swift.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Billy Joel",
-        "role": "Songwriting",
-        "score": 94,
-        "image": "images/7-16-billy-joel.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Ed Sheeran",
-        "role": "Songwriting",
-        "score": 91,
-        "image": "images/7-17-ed-sheeran.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Michael Jackson",
-        "role": "Performance",
-        "score": 99,
-        "image": "images/7-18-michael-jackson.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Prince",
-        "role": "Performance",
-        "score": 99,
-        "image": "images/7-19-prince.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Beyoncé",
-        "role": "Performance",
-        "score": 98,
-        "image": "images/7-20-beyonce.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Elvis Presley",
-        "role": "Performance",
-        "score": 98,
-        "image": "images/7-21-elvis-presley.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Madonna",
-        "role": "Performance",
-        "score": 97,
-        "image": "images/7-22-madonna.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Bruno Mars",
-        "role": "Performance",
-        "score": 95,
-        "image": "images/7-23-bruno-mars.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Lady Gaga",
-        "role": "Performance",
-        "score": 96,
-        "image": "images/7-24-lady-gaga.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "The Weeknd",
-        "role": "Performance",
-        "score": 95,
-        "image": "images/7-25-the-weeknd.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Rihanna",
-        "role": "Performance",
-        "score": 95,
-        "image": "images/7-26-rihanna.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Elton John",
-        "role": "Instrumente",
-        "score": 97,
-        "image": "images/7-32-elton-john.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "David Bowie",
-        "role": "Instrumente",
-        "score": 98,
-        "image": "images/7-33-david-bowie.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Quincy Jones",
-        "role": "Produktion",
-        "score": 99,
-        "image": "images/7-36-quincy-jones.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Daft Punk",
-        "role": "Produktion",
-        "score": 97,
-        "image": "images/7-39-daft-punk.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Timbaland",
-        "role": "Produktion",
-        "score": 95,
-        "image": "images/7-41-timbaland.jpg",
-        "group": "R&B"
-      },
-      {
-        "name": "Max Martin",
-        "role": "Produktion",
-        "score": 96,
-        "image": "images/7-42-max-martin.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Avicii",
-        "role": "Produktion",
-        "score": 94,
-        "image": "images/7-43-avicii.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "David Guetta",
-        "role": "Produktion",
-        "score": 92,
-        "image": "images/7-44-david-guetta.jpg",
-        "group": "Pop"
-      },
-      {
-        "name": "Usher",
-        "role": "Gesang",
-        "score": 95,
-        "group": "R&B",
-        "image": "images/usher.jpg"
-      },
-      {
-        "name": "Chris Brown",
-        "role": "Songwriting",
-        "score": 94,
-        "group": "R&B",
-        "image": "images/chris-brown.jpg"
-      },
-      {
-        "name": "Frank Ocean",
-        "role": "Performance",
-        "score": 93,
-        "group": "R&B",
-        "image": "images/frank-ocean.jpg"
-      },
-      {
-        "name": "SZA",
-        "role": "Produktion",
-        "score": 92,
-        "group": "R&B",
-        "image": "images/sza.jpg"
-      },
-      {
-        "name": "Alicia Keys",
-        "role": "Hits",
-        "score": 91,
-        "group": "R&B",
-        "image": "images/alicia-keys.jpg"
-      },
-      {
-        "name": "Mary J. Blige",
-        "role": "Gesang",
-        "score": 90,
-        "group": "R&B",
-        "image": "images/mary-j-blige.jpg"
-      },
-      {
-        "name": "Aaliyah",
-        "role": "Songwriting",
-        "score": 89,
-        "group": "R&B",
-        "image": "images/aaliyah.jpg"
-      },
-      {
-        "name": "Ne-Yo",
-        "role": "Performance",
-        "score": 88,
-        "group": "R&B",
-        "image": "images/ne-yo.jpg"
-      },
-      {
-        "name": "John Legend",
-        "role": "Produktion",
-        "score": 87,
-        "group": "R&B",
-        "image": "images/john-legend.jpg"
-      },
-      {
-        "name": "Miguel",
-        "role": "Hits",
-        "score": 86,
-        "group": "R&B",
-        "image": "images/miguel.jpg"
-      },
-      {
-        "name": "Daniel Caesar",
-        "role": "Gesang",
-        "score": 95,
-        "group": "R&B",
-        "image": "images/daniel-caesar.jpg"
-      },
-      {
-        "name": "Giveon",
-        "role": "Songwriting",
-        "score": 94,
-        "group": "R&B",
-        "image": "images/giveon.jpg"
-      },
-      {
-        "name": "H.E.R.",
-        "role": "Performance",
-        "score": 93,
-        "group": "R&B",
-        "image": "images/h-e-r.jpg"
-      },
-      {
-        "name": "TLC",
-        "role": "Produktion",
-        "score": 92,
-        "group": "R&B",
-        "image": "images/tlc.jpg"
-      },
-      {
-        "name": "Destiny’s Child",
-        "role": "Hits",
-        "score": 91,
-        "group": "R&B",
-        "image": "images/destinys-child.jpg"
-      },
-      {
-        "name": "Janet Jackson",
-        "role": "Gesang",
-        "score": 90,
-        "group": "R&B",
-        "image": "images/janet-jackson.jpg"
-      },
-      {
-        "name": "D’Angelo",
-        "role": "Songwriting",
-        "score": 89,
-        "group": "R&B",
-        "image": "images/dangelo.jpg"
-      },
-      {
-        "name": "Erykah Badu",
-        "role": "Performance",
-        "score": 88,
-        "group": "R&B",
-        "image": "images/erykah-badu.jpg"
-      },
-      {
-        "name": "Maxwell",
-        "role": "Produktion",
-        "score": 87,
-        "group": "R&B",
-        "image": "images/maxwell.jpg"
-      },
-      {
-        "name": "PARTYNEXTDOOR",
-        "role": "Hits",
-        "score": 86,
-        "group": "R&B",
-        "image": "images/partynextdoor.jpg"
-      },
-      {
-        "name": "Bad Bunny",
-        "role": "Gesang",
-        "score": 95,
-        "group": "Pop",
-        "image": "images/bad-bunny.jpg"
-      },
-      {
-        "name": "BTS",
-        "role": "Songwriting",
-        "score": 94,
-        "group": "Pop",
-        "image": "images/bts.jpg"
-      },
-      {
-        "name": "BLACKPINK",
-        "role": "Performance",
-        "score": 93,
-        "group": "Pop",
-        "image": "images/blackpink.jpg"
-      },
-      {
-        "name": "Shakira",
-        "role": "Produktion",
-        "score": 92,
-        "group": "Pop",
-        "image": "images/shakira.jpg"
-      },
-      {
-        "name": "Dua Lipa",
-        "role": "Hits",
-        "score": 91,
-        "group": "Pop",
-        "image": "images/dua-lipa.jpg"
-      },
-      {
-        "name": "Ariana Grande",
-        "role": "Gesang",
-        "score": 90,
-        "group": "Pop",
-        "image": "images/ariana-grande.jpg"
-      },
-      {
-        "name": "Justin Bieber",
-        "role": "Songwriting",
-        "score": 89,
-        "group": "Pop",
-        "image": "images/justin-bieber.jpg"
-      },
-      {
-        "name": "Billie Eilish",
-        "role": "Performance",
-        "score": 88,
-        "group": "Pop",
-        "image": "images/billie-eilish.jpg"
-      },
-      {
-        "name": "Harry Styles",
-        "role": "Produktion",
-        "score": 87,
-        "group": "Pop",
-        "image": "images/harry-styles.jpg"
-      },
-      {
-        "name": "Selena Gomez",
-        "role": "Hits",
-        "score": 86,
-        "group": "Pop",
-        "image": "images/selena-gomez.jpg"
-      },
-      {
-        "name": "Miley Cyrus",
-        "role": "Gesang",
-        "score": 95,
-        "group": "Pop",
-        "image": "images/miley-cyrus.jpg"
-      },
-      {
-        "name": "Olivia Rodrigo",
-        "role": "Songwriting",
-        "score": 94,
-        "group": "Pop",
-        "image": "images/olivia-rodrigo.jpg"
-      },
-      {
-        "name": "Doja Cat",
-        "role": "Performance",
-        "score": 93,
-        "group": "Pop",
-        "image": "images/doja-cat.jpg"
-      },
-      {
-        "name": "Edith Piaf",
-        "role": "Produktion",
-        "score": 92,
-        "group": "Pop",
-        "image": "images/edith-piaf.jpg"
-      },
-      {
-        "name": "ABBA",
-        "role": "Hits",
-        "score": 91,
-        "group": "Pop",
-        "image": "images/abba.jpg"
-      },
-      {
-        "name": "Coldplay",
-        "role": "Gesang",
-        "score": 90,
-        "group": "Pop",
-        "image": "images/coldplay.jpg"
-      },
-      {
-        "name": "Queen",
-        "role": "Songwriting",
-        "score": 89,
-        "group": "Pop",
-        "image": "images/queen.jpg"
-      },
-      {
-        "name": "Justin Timberlake",
-        "role": "Performance",
-        "score": 88,
-        "group": "Pop",
-        "image": "images/justin-timberlake.jpg"
-      },
-      {
-        "name": "Enrique Iglesias",
-        "role": "Produktion",
-        "score": 87,
-        "group": "Pop",
-        "image": "images/enrique-iglesias.jpg"
-      },
-      {
-        "name": "Karol G",
-        "role": "Hits",
-        "score": 86,
-        "group": "Pop",
-        "image": "images/karol-g.jpg"
-      },
-      {
-        "name": "J Balvin",
-        "role": "Gesang",
-        "score": 95,
-        "group": "Pop",
-        "image": "images/j-balvin.jpg"
-      },
-      {
-        "name": "Rosalía",
-        "role": "Songwriting",
-        "score": 94,
-        "group": "Pop",
-        "image": "images/rosalia.jpg"
-      },
-      {
-        "name": "Post Malone",
-        "role": "Performance",
-        "score": 93,
-        "group": "Pop",
-        "image": "images/post-malone.jpg"
-      },
-      {
-        "name": "Imagine Dragons",
-        "role": "Produktion",
-        "score": 92,
-        "group": "Pop",
-        "image": "images/imagine-dragons.jpg"
-      },
-      {
-        "name": "Sam Smith",
-        "role": "Hits",
-        "score": 91,
-        "group": "Pop",
-        "image": "images/sam-smith.jpg"
+        "image": "images/new-johnny-depp.jpg"
       }
     ],
-    "groups": [
-      "Schauspieler",
-      "Models",
-      "Regisseure",
-      "R&B",
-      "Pop",
-      "US-Rap"
-    ]
+    "goal": "Wer dreht den besseren Film?"
   },
   {
     "name": "Apps",
@@ -5712,7 +4659,8 @@ window.DEFAULT_CATEGORIES = [
         "score": 97,
         "image": "images/new-kick.jpg"
       }
-    ]
+    ],
+    "goal": "Wer hat das coolere Handy?"
   },
   {
     "name": "Videospiele",
@@ -6108,7 +5056,8 @@ window.DEFAULT_CATEGORIES = [
       "Xbox",
       "Mobile",
       "Steam-Hits"
-    ]
+    ],
+    "goal": "Wer hat die bessere Spielesammlung?"
   },
   {
     "name": "Superkräfte",
@@ -6409,7 +5358,8 @@ window.DEFAULT_CATEGORIES = [
         "score": 92,
         "image": "images/new-unendliche-ausdauer.jpg"
       }
-    ]
+    ],
+    "goal": "Wer hat die mächtigste Kombination aus Superkräften?"
   },
   {
     "name": "Sandwich",
@@ -6754,7 +5704,8 @@ window.DEFAULT_CATEGORIES = [
         "score": 97,
         "image": "images/new-karamellisierte-zwiebeln.jpg"
       }
-    ]
+    ],
+    "goal": "Wer kreiert das leckerste Sandwich?"
   },
   {
     "name": "Burger",
@@ -7099,6 +6050,7 @@ window.DEFAULT_CATEGORIES = [
         "score": 97,
         "image": "images/new-karamellisierte-zwiebeln.jpg"
       }
-    ]
+    ],
+    "goal": "Wer kreiert den besten Burger?"
   }
 ];
