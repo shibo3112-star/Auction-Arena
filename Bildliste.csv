@@ -1,0 +1,958 @@
+﻿Kategorie;Name;Bildpfad;Unterkategorie
+NBA All-Time;Magic Johnson;images/0-0-magic-johnson.jpg;
+NBA All-Time;Stephen Curry;images/0-1-stephen-curry.jpg;
+NBA All-Time;Chris Paul;images/0-2-chris-paul.jpg;
+NBA All-Time;Steve Nash;images/0-3-steve-nash.jpg;
+NBA All-Time;Oscar Robertson;images/0-4-oscar-robertson.jpg;
+NBA All-Time;Isiah Thomas;images/0-5-isiah-thomas.jpg;
+NBA All-Time;Jason Kidd;images/0-6-jason-kidd.jpg;
+NBA All-Time;Russell Westbrook;images/0-7-russell-westbrook.jpg;
+NBA All-Time;Damian Lillard;images/0-8-damian-lillard.jpg;
+NBA All-Time;John Stockton;images/0-9-john-stockton.jpg;
+NBA All-Time;Michael Jordan;images/0-10-michael-jordan.jpg;
+NBA All-Time;Kobe Bryant;images/0-11-kobe-bryant.jpg;
+NBA All-Time;Dwyane Wade;images/0-12-dwyane-wade.jpg;
+NBA All-Time;James Harden;images/0-13-james-harden.jpg;
+NBA All-Time;Klay Thompson;images/0-14-klay-thompson.jpg;
+NBA All-Time;Ray Allen;images/0-15-ray-allen.jpg;
+NBA All-Time;Reggie Miller;images/0-16-reggie-miller.jpg;
+NBA All-Time;Manu Ginobili;images/0-17-manu-ginobili.jpg;
+NBA All-Time;Allen Iverson;images/0-18-allen-iverson.jpg;
+NBA All-Time;Tracy McGrady;images/0-19-tracy-mcgrady.jpg;
+NBA All-Time;LeBron James;images/0-20-lebron-james.jpg;
+NBA All-Time;Larry Bird;images/0-21-larry-bird.jpg;
+NBA All-Time;Kevin Durant;images/0-22-kevin-durant.jpg;
+NBA All-Time;Scottie Pippen;images/0-23-scottie-pippen.jpg;
+NBA All-Time;Kawhi Leonard;images/0-24-kawhi-leonard.jpg;
+NBA All-Time;Julius Erving;images/0-25-julius-erving.jpg;
+NBA All-Time;Carmelo Anthony;images/0-26-carmelo-anthony.jpg;
+NBA All-Time;Paul Pierce;images/0-27-paul-pierce.jpg;
+NBA All-Time;Jimmy Butler;images/0-28-jimmy-butler.jpg;
+NBA All-Time;Paul George;images/0-29-paul-george.jpg;
+NBA All-Time;Tim Duncan;images/0-30-tim-duncan.jpg;
+NBA All-Time;Kevin Garnett;images/0-31-kevin-garnett.jpg;
+NBA All-Time;Dirk Nowitzki;images/0-32-dirk-nowitzki.jpg;
+NBA All-Time;Giannis Antetokounmpo;images/0-33-giannis-antetokounmpo.jpg;
+NBA All-Time;Karl Malone;images/0-34-karl-malone.jpg;
+NBA All-Time;Charles Barkley;images/0-35-charles-barkley.jpg;
+NBA All-Time;Dennis Rodman;images/0-36-dennis-rodman.jpg;
+NBA All-Time;Chris Bosh;images/0-37-chris-bosh.jpg;
+NBA All-Time;Pau Gasol;images/0-38-pau-gasol.jpg;
+NBA All-Time;Anthony Davis;images/0-39-anthony-davis.jpg;
+NBA All-Time;Shaquille O’Neal;images/0-40-shaquille-oneal.jpg;
+NBA All-Time;Kareem Abdul-Jabbar;images/0-41-kareem-abdul-jabbar.jpg;
+NBA All-Time;Hakeem Olajuwon;images/0-42-hakeem-olajuwon.jpg;
+NBA All-Time;Nikola Jokic;images/0-43-nikola-jokic.jpg;
+NBA All-Time;Bill Russell;images/0-44-bill-russell.jpg;
+NBA All-Time;Wilt Chamberlain;images/0-45-wilt-chamberlain.jpg;
+NBA All-Time;Dwight Howard;images/0-46-dwight-howard.jpg;
+NBA All-Time;Yao Ming;images/0-47-yao-ming.jpg;
+NBA All-Time;Ben Wallace;images/0-48-ben-wallace.jpg;
+NBA All-Time;David Robinson;images/0-49-david-robinson.jpg;
+NBA All-Time;Luka Doncic;images/0-50-luka-doncic.jpg;
+NBA All-Time;Shai Gilgeous-Alexander;images/0-51-shai-gilgeous-alexander.jpg;
+NBA All-Time;Jayson Tatum;images/0-52-jayson-tatum.jpg;
+NBA All-Time;Anthony Edwards;images/0-53-anthony-edwards.jpg;
+NBA All-Time;Victor Wembanyama;images/0-54-victor-wembanyama.jpg;
+NBA All-Time;Joel Embiid;images/0-55-joel-embiid.jpg;
+NBA All-Time;Devin Booker;images/0-56-devin-booker.jpg;
+NBA All-Time;Jalen Brunson;images/0-57-jalen-brunson.jpg;
+NBA All-Time;Tyrese Haliburton;images/0-58-tyrese-haliburton.jpg;
+NBA All-Time;Donovan Mitchell;images/0-59-donovan-mitchell.jpg;
+NBA All-Time;Jaylen Brown;images/0-60-jaylen-brown.jpg;
+NBA All-Time;Bam Adebayo;images/0-61-bam-adebayo.jpg;
+NBA All-Time;Karl-Anthony Towns;images/0-62-karl-anthony-towns.jpg;
+NBA All-Time;Paolo Banchero;images/0-63-paolo-banchero.jpg;
+NBA All-Time;Evan Mobley;images/0-64-evan-mobley.jpg;
+NBA All-Time;Cade Cunningham;images/0-65-cade-cunningham.jpg;
+NBA All-Time;Jalen Williams;images/0-66-jalen-williams.jpg;
+NBA All-Time;Alperen Sengun;images/0-67-alperen-sengun.jpg;
+NBA All-Time;Franz Wagner;images/0-68-franz-wagner.jpg;
+NBA All-Time;Scottie Barnes;images/0-69-scottie-barnes.jpg;
+NBA All-Time;Jaren Jackson Jr.;images/0-70-jaren-jackson-jr.jpg;
+NBA All-Time;De’Aaron Fox;images/0-71-deaaron-fox.jpg;
+NBA All-Time;Trae Young;images/0-72-trae-young.jpg;
+NBA All-Time;Darius Garland;images/0-73-darius-garland.jpg;
+NBA All-Time;Desmond Bane;images/0-74-desmond-bane.jpg;
+NBA All-Time;Jamal Murray;images/0-75-jamal-murray.jpg;
+NBA All-Time;Chet Holmgren;images/0-76-chet-holmgren.jpg;
+NBA All-Time;Amen Thompson;images/0-77-amen-thompson.jpg;
+NBA All-Time;Tyrese Maxey;images/0-78-tyrese-maxey.jpg;
+NBA All-Time;Pascal Siakam;images/0-79-pascal-siakam.jpg;
+Fußball All-Time;Neuer;images/1-0-neuer.jpg;
+Fußball All-Time;Buffon;images/1-1-buffon.jpg;
+Fußball All-Time;Casillas;images/1-2-casillas.jpg;
+Fußball All-Time;Yashin;images/1-3-yashin.jpg;
+Fußball All-Time;Kahn;images/1-4-kahn.jpg;
+Fußball All-Time;Cech;images/1-5-cech.jpg;
+Fußball All-Time;Van der Sar;images/1-6-van-der-sar.jpg;
+Fußball All-Time;Courtois;images/1-7-courtois.jpg;
+Fußball All-Time;Alisson;images/1-8-alisson.jpg;
+Fußball All-Time;Dida;images/1-9-dida.jpg;
+Fußball All-Time;De Gea;images/1-10-de-gea.jpg;
+Fußball All-Time;Oblak;images/1-11-oblak.jpg;
+Fußball All-Time;Maldini;images/1-12-maldini.jpg;
+Fußball All-Time;Beckenbauer;images/1-13-beckenbauer.jpg;
+Fußball All-Time;Ramos;images/1-14-ramos.jpg;
+Fußball All-Time;Puyol;images/1-15-puyol.jpg;
+Fußball All-Time;Cannavaro;images/1-16-cannavaro.jpg;
+Fußball All-Time;Nesta;images/1-17-nesta.jpg;
+Fußball All-Time;Van Dijk;images/1-18-van-dijk.jpg;
+Fußball All-Time;Roberto Carlos;images/1-19-roberto-carlos.jpg;
+Fußball All-Time;Cafu;images/1-20-cafu.jpg;
+Fußball All-Time;Lahm;images/1-21-lahm.jpg;
+Fußball All-Time;Dani Alves;images/1-22-dani-alves.jpg;
+Fußball All-Time;Marcelo;images/1-23-marcelo.jpg;
+Fußball All-Time;Piqué;images/1-24-pique.jpg;
+Fußball All-Time;Terry;images/1-25-terry.jpg;
+Fußball All-Time;Ferdinand;images/1-26-ferdinand.jpg;
+Fußball All-Time;Zanetti;images/1-27-zanetti.jpg;
+Fußball All-Time;Chiellini;images/1-28-chiellini.jpg;
+Fußball All-Time;Ashley Cole;images/1-29-ashley-cole.jpg;
+Fußball All-Time;Thuram;images/1-30-thuram.jpg;
+Fußball All-Time;Koeman;images/1-31-koeman.jpg;
+Fußball All-Time;Zidane;images/1-32-zidane.jpg;
+Fußball All-Time;Maradona;images/1-33-maradona.jpg;
+Fußball All-Time;Xavi;images/1-34-xavi.jpg;
+Fußball All-Time;Iniesta;images/1-35-iniesta.jpg;
+Fußball All-Time;Modric;images/1-36-modric.jpg;
+Fußball All-Time;Kroos;images/1-37-kroos.jpg;
+Fußball All-Time;De Bruyne;images/1-38-de-bruyne.jpg;
+Fußball All-Time;Pirlo;images/1-39-pirlo.jpg;
+Fußball All-Time;Gerrard;images/1-40-gerrard.jpg;
+Fußball All-Time;Lampard;images/1-41-lampard.jpg;
+Fußball All-Time;Scholes;images/1-42-scholes.jpg;
+Fußball All-Time;Vieira;images/1-43-vieira.jpg;
+Fußball All-Time;Busquets;images/1-44-busquets.jpg;
+Fußball All-Time;Kaká;images/1-45-kaka.jpg;
+Fußball All-Time;Kanté;images/1-46-kante.jpg;
+Fußball All-Time;Özil;images/1-47-ozil.jpg;
+Fußball All-Time;Beckham;images/1-48-beckham.jpg;
+Fußball All-Time;Schweinsteiger;images/1-49-schweinsteiger.jpg;
+Fußball All-Time;Matthäus;images/1-50-matthaus.jpg;
+Fußball All-Time;Platini;images/1-51-platini.jpg;
+Fußball All-Time;Messi;images/1-52-messi.jpg;
+Fußball All-Time;Cristiano Ronaldo;images/1-53-cristiano-ronaldo.jpg;
+Fußball All-Time;Pelé;images/1-54-pele.jpg;
+Fußball All-Time;Ronaldo Nazário;images/1-55-ronaldo-nazario.jpg;
+Fußball All-Time;Cruyff;images/1-56-cruyff.jpg;
+Fußball All-Time;Ronaldinho;images/1-57-ronaldinho.jpg;
+Fußball All-Time;Henry;images/1-58-henry.jpg;
+Fußball All-Time;Neymar;images/1-59-neymar.jpg;
+Fußball All-Time;Mbappé;images/1-60-mbappe.jpg;
+Fußball All-Time;Haaland;images/1-61-haaland.jpg;
+Fußball All-Time;Lewandowski;images/1-62-lewandowski.jpg;
+Fußball All-Time;Suárez;images/1-63-suarez.jpg;
+Fußball All-Time;Benzema;images/1-64-benzema.jpg;
+Fußball All-Time;Salah;images/1-65-salah.jpg;
+Fußball All-Time;Robben;images/1-66-robben.jpg;
+Fußball All-Time;Ribéry;images/1-67-ribery.jpg;
+Fußball All-Time;Eto’o;images/1-68-etoo.jpg;
+Fußball All-Time;Drogba;images/1-69-drogba.jpg;
+Fußball All-Time;Rooney;images/1-70-rooney.jpg;
+Fußball All-Time;Gerd Müller;images/1-71-gerd-muller.jpg;
+Anime Battle;Goku;images/2-0-goku.jpg;Dragon Ball
+Anime Battle;Vegeta;images/2-2-vegeta.jpg;Dragon Ball
+Anime Battle;Broly;images/2-8-broly.jpg;Dragon Ball
+Anime Battle;Beerus;images/2-18-beerus.jpg;Dragon Ball
+Anime Battle;Gohan;images/gohan.jpg;Dragon Ball
+Anime Battle;Trunks;images/trunks.jpg;Dragon Ball
+Anime Battle;Piccolo;images/piccolo.jpg;Dragon Ball
+Anime Battle;Frieza;images/frieza.jpg;Dragon Ball
+Anime Battle;Cell;images/cell.jpg;Dragon Ball
+Anime Battle;Majin Buu;images/majin-buu.jpg;Dragon Ball
+Anime Battle;Whis;images/whis.jpg;Dragon Ball
+Anime Battle;Jiren;images/jiren.jpg;Dragon Ball
+Anime Battle;Hit;images/hit.jpg;Dragon Ball
+Anime Battle;Android 17;images/android-17.jpg;Dragon Ball
+Anime Battle;Android 18;images/android-18.jpg;Dragon Ball
+Anime Battle;Gotenks;images/gotenks.jpg;Dragon Ball
+Anime Battle;Kefla;images/kefla.jpg;Dragon Ball
+Anime Battle;Toppo;images/toppo.jpg;Dragon Ball
+Anime Battle;Krillin;images/krillin.jpg;Dragon Ball
+Anime Battle;Tien;images/tien.jpg;Dragon Ball
+Anime Battle;Master Roshi;images/master-roshi.jpg;Dragon Ball
+Anime Battle;Granolah;images/granolah.jpg;Dragon Ball
+Anime Battle;Luffy;images/2-3-luffy.jpg;One Piece
+Anime Battle;Zoro;images/2-4-zoro.jpg;One Piece
+Anime Battle;Law;images/2-17-law.jpg;One Piece
+Anime Battle;Shanks;images/2-39-shanks.jpg;One Piece
+Anime Battle;Sanji;images/sanji.jpg;One Piece
+Anime Battle;Kaido;images/kaido.jpg;One Piece
+Anime Battle;Big Mom;images/big-mom.jpg;One Piece
+Anime Battle;Whitebeard;images/whitebeard.jpg;One Piece
+Anime Battle;Blackbeard;images/blackbeard.jpg;One Piece
+Anime Battle;Akainu;images/akainu.jpg;One Piece
+Anime Battle;Aokiji;images/aokiji.jpg;One Piece
+Anime Battle;Kizaru;images/kizaru.jpg;One Piece
+Anime Battle;Mihawk;images/mihawk.jpg;One Piece
+Anime Battle;Rayleigh;images/rayleigh.jpg;One Piece
+Anime Battle;Roger;images/roger.jpg;One Piece
+Anime Battle;Sabo;images/sabo.jpg;One Piece
+Anime Battle;Marco;images/marco.jpg;One Piece
+Anime Battle;Kid;images/kid.jpg;One Piece
+Anime Battle;Yamato;images/yamato.jpg;One Piece
+Anime Battle;Katakuri;images/katakuri.jpg;One Piece
+Anime Battle;King;images/king.jpg;One Piece
+Anime Battle;Boa Hancock;images/boa-hancock.jpg;One Piece
+Anime Battle;Madara;images/2-12-madara.jpg;Naruto
+Anime Battle;Sasuke;images/2-19-sasuke.jpg;Naruto
+Anime Battle;Itachi;images/2-21-itachi.jpg;Naruto
+Anime Battle;Kakashi;images/2-24-kakashi.jpg;Naruto
+Anime Battle;Minato;images/2-30-minato.jpg;Naruto
+Anime Battle;Naruto;images/2-33-naruto.jpg;Naruto
+Anime Battle;Hashirama;images/hashirama.jpg;Naruto
+Anime Battle;Tobirama;images/tobirama.jpg;Naruto
+Anime Battle;Hiruzen;images/hiruzen.jpg;Naruto
+Anime Battle;Jiraiya;images/jiraiya.jpg;Naruto
+Anime Battle;Tsunade;images/tsunade.jpg;Naruto
+Anime Battle;Orochimaru;images/orochimaru.jpg;Naruto
+Anime Battle;Pain;images/pain.jpg;Naruto
+Anime Battle;Obito;images/obito.jpg;Naruto
+Anime Battle;Kaguya;images/kaguya.jpg;Naruto
+Anime Battle;Gaara;images/gaara.jpg;Naruto
+Anime Battle;Rock Lee;images/rock-lee.jpg;Naruto
+Anime Battle;Might Guy;images/might-guy.jpg;Naruto
+Anime Battle;Killer Bee;images/killer-bee.jpg;Naruto
+Anime Battle;Deidara;images/deidara.jpg;Naruto
+Anime Battle;Sasori;images/sasori.jpg;Naruto
+Anime Battle;Neji;images/neji.jpg;Naruto
+Anime Battle;Tanjiro;images/2-7-tanjiro.jpg;Demon Slayer
+Anime Battle;Yoriichi;images/2-29-yoriichi.jpg;Demon Slayer
+Anime Battle;Muzan;images/muzan.jpg;Demon Slayer
+Anime Battle;Kokushibo;images/kokushibo.jpg;Demon Slayer
+Anime Battle;Doma;images/doma.jpg;Demon Slayer
+Anime Battle;Akaza;images/akaza.jpg;Demon Slayer
+Anime Battle;Hantengu;images/hantengu.jpg;Demon Slayer
+Anime Battle;Gyokko;images/gyokko.jpg;Demon Slayer
+Anime Battle;Gyutaro;images/gyutaro.jpg;Demon Slayer
+Anime Battle;Daki;images/daki.jpg;Demon Slayer
+Anime Battle;Giyu;images/giyu.jpg;Demon Slayer
+Anime Battle;Rengoku;images/rengoku.jpg;Demon Slayer
+Anime Battle;Sanemi;images/sanemi.jpg;Demon Slayer
+Anime Battle;Gyomei;images/gyomei.jpg;Demon Slayer
+Anime Battle;Muichiro;images/muichiro.jpg;Demon Slayer
+Anime Battle;Obanai;images/obanai.jpg;Demon Slayer
+Anime Battle;Mitsuri;images/mitsuri.jpg;Demon Slayer
+Anime Battle;Shinobu;images/shinobu.jpg;Demon Slayer
+Anime Battle;Zenitsu;images/zenitsu.jpg;Demon Slayer
+Anime Battle;Inosuke;images/inosuke.jpg;Demon Slayer
+Anime Battle;Nezuko;images/nezuko.jpg;Demon Slayer
+Anime Battle;Kanao;images/kanao.jpg;Demon Slayer
+Anime Battle;Dio;images/2-25-dio.jpg;JoJo's Bizarre Adventure
+Anime Battle;Jotaro;images/2-37-jotaro.jpg;JoJo's Bizarre Adventure
+Anime Battle;Joseph Joestar;images/joseph-joestar.jpg;JoJo's Bizarre Adventure
+Anime Battle;Jonathan Joestar;images/jonathan-joestar.jpg;JoJo's Bizarre Adventure
+Anime Battle;Josuke Higashikata;images/josuke-higashikata.jpg;JoJo's Bizarre Adventure
+Anime Battle;Giorno Giovanna;images/giorno-giovanna.jpg;JoJo's Bizarre Adventure
+Anime Battle;Jolyne Cujoh;images/jolyne-cujoh.jpg;JoJo's Bizarre Adventure
+Anime Battle;Johnny Joestar;images/johnny-joestar.jpg;JoJo's Bizarre Adventure
+Anime Battle;Funny Valentine;images/funny-valentine.jpg;JoJo's Bizarre Adventure
+Anime Battle;Enrico Pucci;images/enrico-pucci.jpg;JoJo's Bizarre Adventure
+Anime Battle;Yoshikage Kira;images/yoshikage-kira.jpg;JoJo's Bizarre Adventure
+Anime Battle;Diavolo;images/diavolo.jpg;JoJo's Bizarre Adventure
+Anime Battle;Bruno Bucciarati;images/bruno-bucciarati.jpg;JoJo's Bizarre Adventure
+Anime Battle;Guido Mista;images/guido-mista.jpg;JoJo's Bizarre Adventure
+Anime Battle;Jean Pierre Polnareff;images/jean-pierre-polnareff.jpg;JoJo's Bizarre Adventure
+Anime Battle;Noriaki Kakyoin;images/noriaki-kakyoin.jpg;JoJo's Bizarre Adventure
+Anime Battle;Muhammad Avdol;images/muhammad-avdol.jpg;JoJo's Bizarre Adventure
+Anime Battle;Rohan Kishibe;images/rohan-kishibe.jpg;JoJo's Bizarre Adventure
+Anime Battle;Kars;images/kars.jpg;JoJo's Bizarre Adventure
+Anime Battle;Wamuu;images/wamuu.jpg;JoJo's Bizarre Adventure
+Anime Battle;Weather Report;images/weather-report.jpg;JoJo's Bizarre Adventure
+Anime Battle;Diego Brando;images/diego-brando.jpg;JoJo's Bizarre Adventure
+Anime Battle;Gojo;images/2-10-gojo.jpg;Jujutsu Kaisen
+Anime Battle;Sukuna;images/2-11-sukuna.jpg;Jujutsu Kaisen
+Anime Battle;Toji;images/2-31-toji.jpg;Jujutsu Kaisen
+Anime Battle;Yuji Itadori;images/yuji-itadori.jpg;Jujutsu Kaisen
+Anime Battle;Yuta Okkotsu;images/yuta-okkotsu.jpg;Jujutsu Kaisen
+Anime Battle;Kenjaku;images/kenjaku.jpg;Jujutsu Kaisen
+Anime Battle;Geto;images/geto.jpg;Jujutsu Kaisen
+Anime Battle;Maki Zenin;images/maki-zenin.jpg;Jujutsu Kaisen
+Anime Battle;Megumi Fushiguro;images/megumi-fushiguro.jpg;Jujutsu Kaisen
+Anime Battle;Hakari;images/hakari.jpg;Jujutsu Kaisen
+Anime Battle;Kashimo;images/kashimo.jpg;Jujutsu Kaisen
+Anime Battle;Mahito;images/mahito.jpg;Jujutsu Kaisen
+Anime Battle;Jogo;images/jogo.jpg;Jujutsu Kaisen
+Anime Battle;Hanami;images/hanami.jpg;Jujutsu Kaisen
+Anime Battle;Dagon;images/dagon.jpg;Jujutsu Kaisen
+Anime Battle;Choso;images/choso.jpg;Jujutsu Kaisen
+Anime Battle;Nanami;images/nanami.jpg;Jujutsu Kaisen
+Anime Battle;Todo;images/todo.jpg;Jujutsu Kaisen
+Anime Battle;Naobito;images/naobito.jpg;Jujutsu Kaisen
+Anime Battle;Naoya;images/naoya.jpg;Jujutsu Kaisen
+Anime Battle;Uraume;images/uraume.jpg;Jujutsu Kaisen
+Anime Battle;Hiromi Higuruma;images/hiromi-higuruma.jpg;Jujutsu Kaisen
+Anime Battle;Gon;images/2-6-gon.jpg;Hunter × Hunter
+Anime Battle;Chrollo;images/2-23-chrollo.jpg;Hunter × Hunter
+Anime Battle;Killua;images/2-27-killua.jpg;Hunter × Hunter
+Anime Battle;Hisoka;images/2-32-hisoka.jpg;Hunter × Hunter
+Anime Battle;Meruem;images/2-34-meruem.jpg;Hunter × Hunter
+Anime Battle;Netero;images/netero.jpg;Hunter × Hunter
+Anime Battle;Pitou;images/pitou.jpg;Hunter × Hunter
+Anime Battle;Pouf;images/pouf.jpg;Hunter × Hunter
+Anime Battle;Youpi;images/youpi.jpg;Hunter × Hunter
+Anime Battle;Adult Gon;images/adult-gon.jpg;Hunter × Hunter
+Anime Battle;Ging Freecss;images/ging-freecss.jpg;Hunter × Hunter
+Anime Battle;Silva Zoldyck;images/silva-zoldyck.jpg;Hunter × Hunter
+Anime Battle;Zeno Zoldyck;images/zeno-zoldyck.jpg;Hunter × Hunter
+Anime Battle;Illumi;images/illumi.jpg;Hunter × Hunter
+Anime Battle;Kurapika;images/kurapika.jpg;Hunter × Hunter
+Anime Battle;Leorio;images/leorio.jpg;Hunter × Hunter
+Anime Battle;Biscuit;images/biscuit.jpg;Hunter × Hunter
+Anime Battle;Feitan;images/feitan.jpg;Hunter × Hunter
+Anime Battle;Phinks;images/phinks.jpg;Hunter × Hunter
+Anime Battle;Uvogin;images/uvogin.jpg;Hunter × Hunter
+Anime Battle;Morel;images/morel.jpg;Hunter × Hunter
+Anime Battle;Knov;images/knov.jpg;Hunter × Hunter
+Anime Battle;Razor;images/razor.jpg;Hunter × Hunter
+Anime Battle;Knuckle;images/knuckle.jpg;Hunter × Hunter
+Pokémon;Charizard;images/3-0-charizard.jpg;
+Pokémon;Ho-Oh;images/3-1-ho-oh.jpg;
+Pokémon;Moltres;images/3-2-moltres.jpg;
+Pokémon;Infernape;images/3-3-infernape.jpg;
+Pokémon;Kyogre;images/3-4-kyogre.jpg;
+Pokémon;Greninja;images/3-5-greninja.jpg;
+Pokémon;Blastoise;images/3-6-blastoise.jpg;
+Pokémon;Gyarados;images/3-7-gyarados.jpg;
+Pokémon;Lapras;images/3-8-lapras.jpg;
+Pokémon;Rayquaza;images/3-9-rayquaza.jpg;
+Pokémon;Garchomp;images/3-10-garchomp.jpg;
+Pokémon;Dragonite;images/3-11-dragonite.jpg;
+Pokémon;Salamence;images/3-12-salamence.jpg;
+Pokémon;Hydreigon;images/3-13-hydreigon.jpg;
+Pokémon;Mewtwo;images/3-14-mewtwo.jpg;
+Pokémon;Lugia;images/3-15-lugia.jpg;
+Pokémon;Alakazam;images/3-16-alakazam.jpg;
+Pokémon;Espeon;images/3-17-espeon.jpg;
+Pokémon;Gardevoir;images/3-18-gardevoir.jpg;
+Pokémon;Pikachu;images/3-19-pikachu.jpg;
+Pokémon;Zapdos;images/3-20-zapdos.jpg;
+Pokémon;Jolteon;images/3-21-jolteon.jpg;
+Pokémon;Raikou;images/3-22-raikou.jpg;
+Pokémon;Gengar;images/3-23-gengar.jpg;
+Pokémon;Mimikyu;images/3-24-mimikyu.jpg;
+Pokémon;Giratina;images/3-25-giratina.jpg;
+Pokémon;Chandelure;images/3-26-chandelure.jpg;
+Pokémon;Metagross;images/3-27-metagross.jpg;
+Pokémon;Scizor;images/3-28-scizor.jpg;
+Pokémon;Lucario;images/3-29-lucario.jpg;
+Pokémon;Corviknight;images/3-30-corviknight.jpg;
+Pokémon;Excadrill;images/3-31-excadrill.jpg;
+Pokémon;Arceus;images/3-32-arceus.jpg;
+Pokémon;Tyranitar;images/3-33-tyranitar.jpg;
+Pokémon;Snorlax;images/3-34-snorlax.jpg;
+Pokémon;Groudon;images/3-35-groudon.jpg;
+Pokémon;Venusaur;images/3-36-venusaur.jpg;
+Pokémon;Umbreon;images/3-37-umbreon.jpg;
+Pokémon;Sylveon;images/3-38-sylveon.jpg;
+Pokémon;Articuno;images/3-39-articuno.jpg;
+Pokémon;Togekiss;images/3-40-togekiss.jpg;
+Pokémon;Weavile;images/3-41-weavile.jpg;
+Superhelden;Superman;images/4-0-superman.jpg;
+Superhelden;Thor;images/4-1-thor.jpg;
+Superhelden;Hulk;images/4-2-hulk.jpg;
+Superhelden;Wonder Woman;images/4-3-wonder-woman.jpg;
+Superhelden;Wolverine;images/4-4-wolverine.jpg;
+Superhelden;Aquaman;images/4-5-aquaman.jpg;
+Superhelden;Deadpool;images/4-6-deadpool.jpg;
+Superhelden;Batman;images/4-7-batman.jpg;
+Superhelden;Captain America;images/4-8-captain-america.jpg;
+Superhelden;Black Panther;images/4-9-black-panther.jpg;
+Superhelden;Daredevil;images/4-10-daredevil.jpg;
+Superhelden;Black Widow;images/4-11-black-widow.jpg;
+Superhelden;Hawkeye;images/4-12-hawkeye.jpg;
+Superhelden;Doctor Strange;images/4-13-doctor-strange.jpg;
+Superhelden;Scarlet Witch;images/4-14-scarlet-witch.jpg;
+Superhelden;Zatanna;images/4-15-zatanna.jpg;
+Superhelden;Shazam;images/4-16-shazam.jpg;
+Superhelden;Raven;images/4-17-raven.jpg;
+Superhelden;Iron Man;images/4-18-iron-man.jpg;
+Superhelden;Vision;images/4-19-vision.jpg;
+Superhelden;Cyborg;images/4-20-cyborg.jpg;
+Superhelden;Ant-Man;images/4-21-ant-man.jpg;
+Superhelden;Flash;images/4-22-flash.jpg;
+Superhelden;Spider-Man;images/4-23-spider-man.jpg;
+Superhelden;Quicksilver;images/4-24-quicksilver.jpg;
+Superhelden;Nightwing;images/4-25-nightwing.jpg;
+Superhelden;Green Lantern;images/4-26-green-lantern.jpg;
+Superhelden;Captain Marvel;images/4-27-captain-marvel.jpg;
+Superhelden;Silver Surfer;images/4-28-silver-surfer.jpg;
+Superhelden;Storm;images/4-29-storm.jpg;
+Superhelden;Jean Grey;images/4-30-jean-grey.jpg;
+Superhelden;Professor X;images/4-31-professor-x.jpg;
+Superhelden;Martian Manhunter;images/4-32-martian-manhunter.jpg;
+Superhelden;Cyclops;images/4-33-cyclops.jpg;
+Musik;Tupac;images/5-0-tupac.jpg;US-Rap
+Musik;Nas;images/5-1-nas.jpg;US-Rap
+Musik;Kendrick Lamar;images/5-2-kendrick-lamar.jpg;US-Rap
+Musik;J. Cole;images/5-3-j-cole.jpg;US-Rap
+Musik;Ice Cube;images/5-4-ice-cube.jpg;US-Rap
+Musik;Pusha T;images/5-5-pusha-t.jpg;US-Rap
+Musik;DMX;images/5-6-dmx.jpg;US-Rap
+Musik;Lupe Fiasco;images/5-7-lupe-fiasco.jpg;US-Rap
+Musik;The Notorious B.I.G.;images/5-8-the-notorious-b-i-g.jpg;US-Rap
+Musik;André 3000;images/5-9-andre-3000.jpg;US-Rap
+Musik;Snoop Dogg;images/5-10-snoop-dogg.jpg;US-Rap
+Musik;Young Thug;images/5-11-young-thug.jpg;US-Rap
+Musik;A$AP Rocky;images/5-12-a-ap-rocky.jpg;US-Rap
+Musik;Method Man;images/5-13-method-man.jpg;US-Rap
+Musik;JID;images/5-14-jid.jpg;US-Rap
+Musik;Future;images/5-15-future.jpg;US-Rap
+Musik;Eminem;images/5-16-eminem.jpg;US-Rap
+Musik;Lil Wayne;images/5-17-lil-wayne.jpg;US-Rap
+Musik;Rakim;images/5-18-rakim.jpg;US-Rap
+Musik;MF DOOM;images/5-19-mf-doom.jpg;US-Rap
+Musik;Big L;images/5-20-big-l.jpg;US-Rap
+Musik;Busta Rhymes;images/5-21-busta-rhymes.jpg;US-Rap
+Musik;Nicki Minaj;images/5-22-nicki-minaj.jpg;US-Rap
+Musik;Big Pun;images/5-23-big-pun.jpg;US-Rap
+Musik;Denzel Curry;images/5-24-denzel-curry.jpg;US-Rap
+Musik;Drake;images/5-25-drake.jpg;US-Rap
+Musik;50 Cent;images/5-26-50-cent.jpg;US-Rap
+Musik;Jay-Z;images/5-27-jay-z.jpg;US-Rap
+Musik;21 Savage;images/5-28-21-savage.jpg;US-Rap
+Musik;Kid Cudi;images/5-29-kid-cudi.jpg;US-Rap
+Musik;Pop Smoke;images/5-30-pop-smoke.jpg;US-Rap
+Musik;Juice WRLD;images/5-31-juice-wrld.jpg;US-Rap
+Musik;Lil Uzi Vert;images/5-32-lil-uzi-vert.jpg;US-Rap
+Musik;Kanye West;images/5-33-kanye-west.jpg;US-Rap
+Musik;Dr. Dre;images/5-34-dr-dre.jpg;US-Rap
+Musik;Travis Scott;images/5-35-travis-scott.jpg;US-Rap
+Musik;Tyler the Creator;images/5-36-tyler-the-creator.jpg;US-Rap
+Musik;Missy Elliott;images/5-37-missy-elliott.jpg;US-Rap
+Musik;Mac Miller;images/5-38-mac-miller.jpg;US-Rap
+Musik;Pharrell Williams;images/5-39-pharrell-williams.jpg;US-Rap
+Musik;Lauryn Hill;images/5-40-lauryn-hill.jpg;US-Rap
+Musik;Whitney Houston;images/7-0-whitney-houston.jpg;R&B
+Musik;Aretha Franklin;images/7-1-aretha-franklin.jpg;R&B
+Musik;Mariah Carey;images/7-2-mariah-carey.jpg;R&B
+Musik;Céline Dion;images/7-3-celine-dion.jpg;Pop
+Musik;Adele;images/7-4-adele.jpg;Pop
+Musik;Amy Winehouse;images/7-5-amy-winehouse.jpg;R&B
+Musik;Stevie Wonder;images/7-6-stevie-wonder.jpg;R&B
+Musik;Frank Sinatra;images/7-7-frank-sinatra.jpg;Pop
+Musik;Freddie Mercury;images/7-8-freddie-mercury.jpg;Pop
+Musik;John Lennon;images/7-10-john-lennon.jpg;Pop
+Musik;Paul McCartney;images/7-11-paul-mccartney.jpg;Pop
+Musik;Taylor Swift;images/7-12-taylor-swift.jpg;Pop
+Musik;Billy Joel;images/7-16-billy-joel.jpg;Pop
+Musik;Ed Sheeran;images/7-17-ed-sheeran.jpg;Pop
+Musik;Michael Jackson;images/7-18-michael-jackson.jpg;Pop
+Musik;Prince;images/7-19-prince.jpg;R&B
+Musik;Beyoncé;images/7-20-beyonce.jpg;R&B
+Musik;Elvis Presley;images/7-21-elvis-presley.jpg;Pop
+Musik;Madonna;images/7-22-madonna.jpg;Pop
+Musik;Bruno Mars;images/7-23-bruno-mars.jpg;R&B
+Musik;Lady Gaga;images/7-24-lady-gaga.jpg;Pop
+Musik;The Weeknd;images/7-25-the-weeknd.jpg;R&B
+Musik;Rihanna;images/7-26-rihanna.jpg;R&B
+Musik;Elton John;images/7-32-elton-john.jpg;Pop
+Musik;David Bowie;images/7-33-david-bowie.jpg;Pop
+Musik;Quincy Jones;images/7-36-quincy-jones.jpg;Pop
+Musik;Daft Punk;images/7-39-daft-punk.jpg;Pop
+Musik;Timbaland;images/7-41-timbaland.jpg;R&B
+Musik;Max Martin;images/7-42-max-martin.jpg;Pop
+Musik;Avicii;images/7-43-avicii.jpg;Pop
+Musik;David Guetta;images/7-44-david-guetta.jpg;Pop
+Musik;Usher;images/usher.jpg;R&B
+Musik;Chris Brown;images/chris-brown.jpg;R&B
+Musik;Frank Ocean;images/frank-ocean.jpg;R&B
+Musik;SZA;images/sza.jpg;R&B
+Musik;Alicia Keys;images/alicia-keys.jpg;R&B
+Musik;Mary J. Blige;images/mary-j-blige.jpg;R&B
+Musik;Aaliyah;images/aaliyah.jpg;R&B
+Musik;Ne-Yo;images/ne-yo.jpg;R&B
+Musik;John Legend;images/john-legend.jpg;R&B
+Musik;Miguel;images/miguel.jpg;R&B
+Musik;Daniel Caesar;images/daniel-caesar.jpg;R&B
+Musik;Giveon;images/giveon.jpg;R&B
+Musik;H.E.R.;images/h-e-r.jpg;R&B
+Musik;TLC;images/tlc.jpg;R&B
+Musik;Destiny’s Child;images/destinys-child.jpg;R&B
+Musik;Janet Jackson;images/janet-jackson.jpg;R&B
+Musik;D’Angelo;images/dangelo.jpg;R&B
+Musik;Erykah Badu;images/erykah-badu.jpg;R&B
+Musik;Maxwell;images/maxwell.jpg;R&B
+Musik;PARTYNEXTDOOR;images/partynextdoor.jpg;R&B
+Musik;Bad Bunny;images/bad-bunny.jpg;Pop
+Musik;BTS;images/bts.jpg;Pop
+Musik;BLACKPINK;images/blackpink.jpg;Pop
+Musik;Shakira;images/shakira.jpg;Pop
+Musik;Dua Lipa;images/dua-lipa.jpg;Pop
+Musik;Ariana Grande;images/ariana-grande.jpg;Pop
+Musik;Justin Bieber;images/justin-bieber.jpg;Pop
+Musik;Billie Eilish;images/billie-eilish.jpg;Pop
+Musik;Harry Styles;images/harry-styles.jpg;Pop
+Musik;Selena Gomez;images/selena-gomez.jpg;Pop
+Musik;Miley Cyrus;images/miley-cyrus.jpg;Pop
+Musik;Olivia Rodrigo;images/olivia-rodrigo.jpg;Pop
+Musik;Doja Cat;images/doja-cat.jpg;Pop
+Musik;Edith Piaf;images/edith-piaf.jpg;Pop
+Musik;ABBA;images/abba.jpg;Pop
+Musik;Coldplay;images/coldplay.jpg;Pop
+Musik;Queen;images/queen.jpg;Pop
+Musik;Justin Timberlake;images/justin-timberlake.jpg;Pop
+Musik;Enrique Iglesias;images/enrique-iglesias.jpg;Pop
+Musik;Karol G;images/karol-g.jpg;Pop
+Musik;J Balvin;images/j-balvin.jpg;Pop
+Musik;Rosalía;images/rosalia.jpg;Pop
+Musik;Post Malone;images/post-malone.jpg;Pop
+Musik;Imagine Dragons;images/imagine-dragons.jpg;Pop
+Musik;Sam Smith;images/sam-smith.jpg;Pop
+Deutschrap;Samy Deluxe;images/6-0-samy-deluxe.jpg;
+Deutschrap;Kool Savas;images/6-1-kool-savas.jpg;
+Deutschrap;OG Keemo;images/6-2-og-keemo.jpg;
+Deutschrap;Marteria;images/6-3-marteria.jpg;
+Deutschrap;Prinz Pi;images/6-4-prinz-pi.jpg;
+Deutschrap;Disarstar;images/6-5-disarstar.jpg;
+Deutschrap;K.I.Z;images/6-6-k-i-z.jpg;
+Deutschrap;Haftbefehl;images/6-7-haftbefehl.jpg;
+Deutschrap;SSIO;images/6-8-ssio.jpg;
+Deutschrap;Genetikk;images/6-9-genetikk.jpg;
+Deutschrap;Luciano;images/6-10-luciano.jpg;
+Deutschrap;Shindy;images/6-11-shindy.jpg;
+Deutschrap;Nimo;images/6-12-nimo.jpg;
+Deutschrap;Azad;images/6-13-azad.jpg;
+Deutschrap;Kollegah;images/6-14-kollegah.jpg;
+Deutschrap;Farid Bang;images/6-15-farid-bang.jpg;
+Deutschrap;PA Sports;images/6-16-pa-sports.jpg;
+Deutschrap;Favorite;images/6-17-favorite.jpg;
+Deutschrap;Asche;images/6-18-asche.jpg;
+Deutschrap;Sun Diego;images/6-19-sun-diego.jpg;
+Deutschrap;Alligatoah;images/6-20-alligatoah.jpg;
+Deutschrap;Capital Bra;images/6-21-capital-bra.jpg;
+Deutschrap;Apache 207;images/6-22-apache-207.jpg;
+Deutschrap;Bonez MC;images/6-23-bonez-mc.jpg;
+Deutschrap;RAF Camora;images/6-24-raf-camora.jpg;
+Deutschrap;Sido;images/6-25-sido.jpg;
+Deutschrap;Bushido;images/6-26-bushido.jpg;
+Deutschrap;Cro;images/6-27-cro.jpg;
+Deutschrap;Ufo361;images/6-28-ufo361.jpg;
+Deutschrap;RIN;images/6-29-rin.jpg;
+Deutschrap;Pashanim;images/6-30-pashanim.jpg;
+Deutschrap;Yung Hurn;images/6-31-yung-hurn.jpg;
+Deutschrap;Trettmann;images/6-32-trettmann.jpg;
+Deutschrap;Azet;images/6-33-azet.jpg;
+Deutschrap;Celo & Abdi;images/6-34-celo-abdi.jpg;
+Deutschrap;Reezy;images/reezy.jpg;Deutschrap
+Celebritys;Leonardo DiCaprio;images/new-leonardo-dicaprio.jpg;Schauspieler
+Celebritys;Brad Pitt;images/new-brad-pitt.jpg;Schauspieler
+Celebritys;Tom Cruise;images/new-tom-cruise.jpg;Schauspieler
+Celebritys;Zendaya;images/new-zendaya.jpg;Schauspieler
+Celebritys;Margot Robbie;images/new-margot-robbie.jpg;Schauspieler
+Celebritys;Denzel Washington;images/new-denzel-washington.jpg;Schauspieler
+Celebritys;Keanu Reeves;images/new-keanu-reeves.jpg;Schauspieler
+Celebritys;Jackie Chan;images/new-jackie-chan.jpg;Schauspieler
+Celebritys;Ryan Gosling;images/new-ryan-gosling.jpg;Schauspieler
+Celebritys;Emma Stone;images/new-emma-stone.jpg;Schauspieler
+Celebritys;Scarlett Johansson;images/new-scarlett-johansson.jpg;Schauspieler
+Celebritys;Will Smith;images/new-will-smith.jpg;Schauspieler
+Celebritys;Samuel L. Jackson;images/new-samuel-l-jackson.jpg;Schauspieler
+Celebritys;Robert De Niro;images/new-robert-de-niro.jpg;Schauspieler
+Celebritys;Al Pacino;images/new-al-pacino.jpg;Schauspieler
+Celebritys;Johnny Depp;images/new-johnny-depp.jpg;Schauspieler
+Celebritys;Naomi Campbell;images/new-naomi-campbell.jpg;Models
+Celebritys;Bella Hadid;images/new-bella-hadid.jpg;Models
+Celebritys;Gigi Hadid;images/new-gigi-hadid.jpg;Models
+Celebritys;Kate Moss;images/new-kate-moss.jpg;Models
+Celebritys;Adriana Lima;images/new-adriana-lima.jpg;Models
+Celebritys;Tyra Banks;images/new-tyra-banks.jpg;Models
+Celebritys;Cindy Crawford;images/new-cindy-crawford.jpg;Models
+Celebritys;Heidi Klum;images/new-heidi-klum.jpg;Models
+Celebritys;Kendall Jenner;images/new-kendall-jenner.jpg;Models
+Celebritys;Cara Delevingne;images/new-cara-delevingne.jpg;Models
+Celebritys;Christopher Nolan;images/new-christopher-nolan.jpg;Regisseure
+Celebritys;Steven Spielberg;images/new-steven-spielberg.jpg;Regisseure
+Celebritys;Martin Scorsese;images/new-martin-scorsese.jpg;Regisseure
+Celebritys;Quentin Tarantino;images/new-quentin-tarantino.jpg;Regisseure
+Celebritys;James Cameron;images/new-james-cameron.jpg;Regisseure
+Celebritys;Hayao Miyazaki;images/new-hayao-miyazaki.jpg;Regisseure
+Celebritys;Wes Anderson;images/new-wes-anderson.jpg;Regisseure
+Celebritys;Greta Gerwig;images/new-greta-gerwig.jpg;Regisseure
+Celebritys;Denis Villeneuve;images/new-denis-villeneuve.jpg;Regisseure
+Celebritys;Bong Joon-ho;images/new-bong-joon-ho.jpg;Regisseure
+Celebritys;MrBeast;images/celebrity-0.jpg;
+Celebritys;Oprah Winfrey;images/celebrity-1.jpg;
+Celebritys;Gordon Ramsay;images/celebrity-2.jpg;
+Celebritys;David Beckham;images/celebrity-3.jpg;
+Celebritys;Cristiano Ronaldo;images/celebrity-4.jpg;
+Celebritys;Lionel Messi;images/celebrity-5.jpg;
+Celebritys;Kim Kardashian;images/celebrity-6.jpg;
+Celebritys;Usain Bolt;images/celebrity-8.jpg;
+Celebritys;Serena Williams;images/celebrity-9.jpg;
+Celebritys;Elon Musk;images/celebrity-10.jpg;
+Celebritys;David Attenborough;images/celebrity-11.jpg;
+Celebritys;Tupac;images/5-0-tupac.jpg;US-Rap
+Celebritys;Nas;images/5-1-nas.jpg;US-Rap
+Celebritys;Kendrick Lamar;images/5-2-kendrick-lamar.jpg;US-Rap
+Celebritys;J. Cole;images/5-3-j-cole.jpg;US-Rap
+Celebritys;Ice Cube;images/5-4-ice-cube.jpg;US-Rap
+Celebritys;Pusha T;images/5-5-pusha-t.jpg;US-Rap
+Celebritys;DMX;images/5-6-dmx.jpg;US-Rap
+Celebritys;Lupe Fiasco;images/5-7-lupe-fiasco.jpg;US-Rap
+Celebritys;The Notorious B.I.G.;images/5-8-the-notorious-b-i-g.jpg;US-Rap
+Celebritys;André 3000;images/5-9-andre-3000.jpg;US-Rap
+Celebritys;Snoop Dogg;images/5-10-snoop-dogg.jpg;US-Rap
+Celebritys;Young Thug;images/5-11-young-thug.jpg;US-Rap
+Celebritys;A$AP Rocky;images/5-12-a-ap-rocky.jpg;US-Rap
+Celebritys;Method Man;images/5-13-method-man.jpg;US-Rap
+Celebritys;JID;images/5-14-jid.jpg;US-Rap
+Celebritys;Future;images/5-15-future.jpg;US-Rap
+Celebritys;Eminem;images/5-16-eminem.jpg;US-Rap
+Celebritys;Lil Wayne;images/5-17-lil-wayne.jpg;US-Rap
+Celebritys;Rakim;images/5-18-rakim.jpg;US-Rap
+Celebritys;MF DOOM;images/5-19-mf-doom.jpg;US-Rap
+Celebritys;Big L;images/5-20-big-l.jpg;US-Rap
+Celebritys;Busta Rhymes;images/5-21-busta-rhymes.jpg;US-Rap
+Celebritys;Nicki Minaj;images/5-22-nicki-minaj.jpg;US-Rap
+Celebritys;Big Pun;images/5-23-big-pun.jpg;US-Rap
+Celebritys;Denzel Curry;images/5-24-denzel-curry.jpg;US-Rap
+Celebritys;Drake;images/5-25-drake.jpg;US-Rap
+Celebritys;50 Cent;images/5-26-50-cent.jpg;US-Rap
+Celebritys;Jay-Z;images/5-27-jay-z.jpg;US-Rap
+Celebritys;21 Savage;images/5-28-21-savage.jpg;US-Rap
+Celebritys;Kid Cudi;images/5-29-kid-cudi.jpg;US-Rap
+Celebritys;Pop Smoke;images/5-30-pop-smoke.jpg;US-Rap
+Celebritys;Juice WRLD;images/5-31-juice-wrld.jpg;US-Rap
+Celebritys;Lil Uzi Vert;images/5-32-lil-uzi-vert.jpg;US-Rap
+Celebritys;Kanye West;images/5-33-kanye-west.jpg;US-Rap
+Celebritys;Dr. Dre;images/5-34-dr-dre.jpg;US-Rap
+Celebritys;Travis Scott;images/5-35-travis-scott.jpg;US-Rap
+Celebritys;Tyler the Creator;images/5-36-tyler-the-creator.jpg;US-Rap
+Celebritys;Missy Elliott;images/5-37-missy-elliott.jpg;US-Rap
+Celebritys;Mac Miller;images/5-38-mac-miller.jpg;US-Rap
+Celebritys;Pharrell Williams;images/5-39-pharrell-williams.jpg;US-Rap
+Celebritys;Lauryn Hill;images/5-40-lauryn-hill.jpg;US-Rap
+Celebritys;Whitney Houston;images/7-0-whitney-houston.jpg;R&B
+Celebritys;Aretha Franklin;images/7-1-aretha-franklin.jpg;R&B
+Celebritys;Mariah Carey;images/7-2-mariah-carey.jpg;R&B
+Celebritys;Céline Dion;images/7-3-celine-dion.jpg;Pop
+Celebritys;Adele;images/7-4-adele.jpg;Pop
+Celebritys;Amy Winehouse;images/7-5-amy-winehouse.jpg;R&B
+Celebritys;Stevie Wonder;images/7-6-stevie-wonder.jpg;R&B
+Celebritys;Frank Sinatra;images/7-7-frank-sinatra.jpg;Pop
+Celebritys;Freddie Mercury;images/7-8-freddie-mercury.jpg;Pop
+Celebritys;John Lennon;images/7-10-john-lennon.jpg;Pop
+Celebritys;Paul McCartney;images/7-11-paul-mccartney.jpg;Pop
+Celebritys;Taylor Swift;images/7-12-taylor-swift.jpg;Pop
+Celebritys;Billy Joel;images/7-16-billy-joel.jpg;Pop
+Celebritys;Ed Sheeran;images/7-17-ed-sheeran.jpg;Pop
+Celebritys;Michael Jackson;images/7-18-michael-jackson.jpg;Pop
+Celebritys;Prince;images/7-19-prince.jpg;R&B
+Celebritys;Beyoncé;images/7-20-beyonce.jpg;R&B
+Celebritys;Elvis Presley;images/7-21-elvis-presley.jpg;Pop
+Celebritys;Madonna;images/7-22-madonna.jpg;Pop
+Celebritys;Bruno Mars;images/7-23-bruno-mars.jpg;R&B
+Celebritys;Lady Gaga;images/7-24-lady-gaga.jpg;Pop
+Celebritys;The Weeknd;images/7-25-the-weeknd.jpg;R&B
+Celebritys;Rihanna;images/7-26-rihanna.jpg;R&B
+Celebritys;Elton John;images/7-32-elton-john.jpg;Pop
+Celebritys;David Bowie;images/7-33-david-bowie.jpg;Pop
+Celebritys;Quincy Jones;images/7-36-quincy-jones.jpg;Pop
+Celebritys;Daft Punk;images/7-39-daft-punk.jpg;Pop
+Celebritys;Timbaland;images/7-41-timbaland.jpg;R&B
+Celebritys;Max Martin;images/7-42-max-martin.jpg;Pop
+Celebritys;Avicii;images/7-43-avicii.jpg;Pop
+Celebritys;David Guetta;images/7-44-david-guetta.jpg;Pop
+Celebritys;Usher;images/usher.jpg;R&B
+Celebritys;Chris Brown;images/chris-brown.jpg;R&B
+Celebritys;Frank Ocean;images/frank-ocean.jpg;R&B
+Celebritys;SZA;images/sza.jpg;R&B
+Celebritys;Alicia Keys;images/alicia-keys.jpg;R&B
+Celebritys;Mary J. Blige;images/mary-j-blige.jpg;R&B
+Celebritys;Aaliyah;images/aaliyah.jpg;R&B
+Celebritys;Ne-Yo;images/ne-yo.jpg;R&B
+Celebritys;John Legend;images/john-legend.jpg;R&B
+Celebritys;Miguel;images/miguel.jpg;R&B
+Celebritys;Daniel Caesar;images/daniel-caesar.jpg;R&B
+Celebritys;Giveon;images/giveon.jpg;R&B
+Celebritys;H.E.R.;images/h-e-r.jpg;R&B
+Celebritys;TLC;images/tlc.jpg;R&B
+Celebritys;Destiny’s Child;images/destinys-child.jpg;R&B
+Celebritys;Janet Jackson;images/janet-jackson.jpg;R&B
+Celebritys;D’Angelo;images/dangelo.jpg;R&B
+Celebritys;Erykah Badu;images/erykah-badu.jpg;R&B
+Celebritys;Maxwell;images/maxwell.jpg;R&B
+Celebritys;PARTYNEXTDOOR;images/partynextdoor.jpg;R&B
+Celebritys;Bad Bunny;images/bad-bunny.jpg;Pop
+Celebritys;BTS;images/bts.jpg;Pop
+Celebritys;BLACKPINK;images/blackpink.jpg;Pop
+Celebritys;Shakira;images/shakira.jpg;Pop
+Celebritys;Dua Lipa;images/dua-lipa.jpg;Pop
+Celebritys;Ariana Grande;images/ariana-grande.jpg;Pop
+Celebritys;Justin Bieber;images/justin-bieber.jpg;Pop
+Celebritys;Billie Eilish;images/billie-eilish.jpg;Pop
+Celebritys;Harry Styles;images/harry-styles.jpg;Pop
+Celebritys;Selena Gomez;images/selena-gomez.jpg;Pop
+Celebritys;Miley Cyrus;images/miley-cyrus.jpg;Pop
+Celebritys;Olivia Rodrigo;images/olivia-rodrigo.jpg;Pop
+Celebritys;Doja Cat;images/doja-cat.jpg;Pop
+Celebritys;Edith Piaf;images/edith-piaf.jpg;Pop
+Celebritys;ABBA;images/abba.jpg;Pop
+Celebritys;Coldplay;images/coldplay.jpg;Pop
+Celebritys;Queen;images/queen.jpg;Pop
+Celebritys;Justin Timberlake;images/justin-timberlake.jpg;Pop
+Celebritys;Enrique Iglesias;images/enrique-iglesias.jpg;Pop
+Celebritys;Karol G;images/karol-g.jpg;Pop
+Celebritys;J Balvin;images/j-balvin.jpg;Pop
+Celebritys;Rosalía;images/rosalia.jpg;Pop
+Celebritys;Post Malone;images/post-malone.jpg;Pop
+Celebritys;Imagine Dragons;images/imagine-dragons.jpg;Pop
+Celebritys;Sam Smith;images/sam-smith.jpg;Pop
+Apps;Clash Royale;images/new-clash-royale.jpg;Handyspiele
+Apps;Clash of Clans;images/new-clash-of-clans.jpg;Handyspiele
+Apps;Brawl Stars;images/new-brawl-stars.jpg;Handyspiele
+Apps;Candy Crush;images/new-candy-crush.jpg;Handyspiele
+Apps;Subway Surfers;images/new-subway-surfers.jpg;Handyspiele
+Apps;Temple Run;images/new-temple-run.jpg;Handyspiele
+Apps;Pokémon GO;images/new-pokemon-go.jpg;Handyspiele
+Apps;Among Us;images/new-among-us.jpg;Handyspiele
+Apps;Roblox;images/new-roblox.jpg;Handyspiele
+Apps;PUBG Mobile;images/new-pubg-mobile.jpg;Handyspiele
+Apps;Free Fire;images/new-free-fire.jpg;Handyspiele
+Apps;Genshin Impact;images/new-genshin-impact.jpg;Handyspiele
+Apps;Monopoly GO;images/new-monopoly-go.jpg;Handyspiele
+Apps;Geometry Dash;images/new-geometry-dash.jpg;Handyspiele
+Apps;Angry Birds;images/new-angry-birds.jpg;Handyspiele
+Apps;Fruit Ninja;images/new-fruit-ninja.jpg;Handyspiele
+Apps;Hay Day;images/new-hay-day.jpg;Handyspiele
+Apps;Mobile Legends;images/new-mobile-legends.jpg;Handyspiele
+Apps;Call of Duty Mobile;images/new-call-of-duty-mobile.jpg;Handyspiele
+Apps;Honkai Star Rail;images/new-honkai-star-rail.jpg;Handyspiele
+Apps;Marvel Snap;images/new-marvel-snap.jpg;Handyspiele
+Apps;8 Ball Pool;images/new-8-ball-pool.jpg;Handyspiele
+Apps;Instagram;images/new-instagram.jpg;Social Media
+Apps;TikTok;images/new-tiktok.jpg;Social Media
+Apps;YouTube;images/new-youtube.jpg;Social Media
+Apps;Snapchat;images/new-snapchat.jpg;Social Media
+Apps;Reddit;images/new-reddit.jpg;Social Media
+Apps;Discord;images/new-discord.jpg;Social Media
+Apps;Facebook;images/new-facebook.jpg;Social Media
+Apps;Threads;images/new-threads.jpg;Social Media
+Apps;X;images/new-x.jpg;Social Media
+Apps;Pinterest;images/new-pinterest.jpg;Social Media
+Apps;Twitch;images/new-twitch.jpg;Social Media
+Apps;WhatsApp;images/new-whatsapp.jpg;Social Media
+Apps;Telegram;images/new-telegram.jpg;Social Media
+Apps;BeReal;images/new-bereal.jpg;Social Media
+Apps;Tumblr;images/new-tumblr.jpg;Social Media
+Apps;LinkedIn;images/new-linkedin.jpg;Social Media
+Apps;WeChat;images/new-wechat.jpg;Social Media
+Apps;LINE;images/new-line.jpg;Social Media
+Apps;Signal;images/new-signal.jpg;Social Media
+Apps;Bluesky;images/new-bluesky.jpg;Social Media
+Apps;Mastodon;images/new-mastodon.jpg;Social Media
+Apps;Kick;images/new-kick.jpg;Social Media
+Videospiele;God of War;images/new-god-of-war.jpg;PlayStation
+Videospiele;The Last of Us;images/new-the-last-of-us.jpg;PlayStation
+Videospiele;Uncharted 4;images/new-uncharted-4.jpg;PlayStation
+Videospiele;Ghost of Tsushima;images/new-ghost-of-tsushima.jpg;PlayStation
+Videospiele;Bloodborne;images/new-bloodborne.jpg;PlayStation
+Videospiele;Spider-Man;images/new-spider-man.jpg;PlayStation
+Videospiele;Horizon Zero Dawn;images/new-horizon-zero-dawn.jpg;PlayStation
+Videospiele;Gran Turismo 7;images/new-gran-turismo-7.jpg;PlayStation
+Videospiele;Ratchet & Clank;images/new-ratchet-clank.jpg;PlayStation
+Videospiele;Astro Bot;images/new-astro-bot.jpg;PlayStation
+Videospiele;Shadow of the Colossus;images/new-shadow-of-the-colossus.jpg;PlayStation
+Videospiele;Final Fantasy VII Remake;images/new-final-fantasy-vii-remake.jpg;PlayStation
+Videospiele;Halo 3;images/new-halo-3.jpg;Xbox
+Videospiele;Forza Horizon 5;images/new-forza-horizon-5.jpg;Xbox
+Videospiele;Gears 5;images/new-gears-5.jpg;Xbox
+Videospiele;Fable;images/new-fable.jpg;Xbox
+Videospiele;Starfield;images/new-starfield.jpg;Xbox
+Videospiele;Sea of Thieves;images/new-sea-of-thieves.jpg;Xbox
+Videospiele;Hi-Fi Rush;images/new-hi-fi-rush.jpg;Xbox
+Videospiele;Pentiment;images/new-pentiment.jpg;Xbox
+Videospiele;Ori and the Will of the Wisps;images/new-ori-and-the-will-of-the-wisps.jpg;Xbox
+Videospiele;Sunset Overdrive;images/new-sunset-overdrive.jpg;Xbox
+Videospiele;Psychonauts 2;images/new-psychonauts-2.jpg;Xbox
+Videospiele;State of Decay 2;images/new-state-of-decay-2.jpg;Xbox
+Videospiele;Clash Royale;images/new-clash-royale.jpg;Mobile
+Videospiele;Brawl Stars;images/new-brawl-stars.jpg;Mobile
+Videospiele;Pokémon GO;images/new-pokemon-go.jpg;Mobile
+Videospiele;Subway Surfers;images/new-subway-surfers.jpg;Mobile
+Videospiele;Candy Crush;images/new-candy-crush.jpg;Mobile
+Videospiele;Geometry Dash;images/new-geometry-dash.jpg;Mobile
+Videospiele;Genshin Impact;images/new-genshin-impact.jpg;Mobile
+Videospiele;PUBG Mobile;images/new-pubg-mobile.jpg;Mobile
+Videospiele;Free Fire;images/new-free-fire.jpg;Mobile
+Videospiele;Monument Valley;images/new-monument-valley.jpg;Mobile
+Videospiele;Angry Birds;images/new-angry-birds.jpg;Mobile
+Videospiele;Hay Day;images/new-hay-day.jpg;Mobile
+Videospiele;Counter-Strike 2;images/new-counter-strike-2.jpg;Steam-Hits
+Videospiele;Dota 2;images/new-dota-2.jpg;Steam-Hits
+Videospiele;Elden Ring;images/new-elden-ring.jpg;Steam-Hits
+Videospiele;Baldur’s Gate 3;images/new-baldurs-gate-3.jpg;Steam-Hits
+Videospiele;Terraria;images/new-terraria.jpg;Steam-Hits
+Videospiele;Stardew Valley;images/new-stardew-valley.jpg;Steam-Hits
+Videospiele;Hades;images/new-hades.jpg;Steam-Hits
+Videospiele;Portal 2;images/new-portal-2.jpg;Steam-Hits
+Videospiele;Half-Life 2;images/new-half-life-2.jpg;Steam-Hits
+Videospiele;Cyberpunk 2077;images/new-cyberpunk-2077.jpg;Steam-Hits
+Videospiele;Rust;images/new-rust.jpg;Steam-Hits
+Videospiele;Garry’s Mod;images/new-garrys-mod.jpg;Steam-Hits
+Videospiele;Left 4 Dead 2;images/new-left-4-dead-2.jpg;Steam-Hits
+Videospiele;Hollow Knight;images/new-hollow-knight.jpg;Steam-Hits
+Videospiele;Team Fortress 2;images/new-team-fortress-2.jpg;Steam-Hits
+Videospiele;Slay the Spire;images/new-slay-the-spire.jpg;Steam-Hits
+Videospiele;Disco Elysium;images/new-disco-elysium.jpg;Steam-Hits
+Videospiele;The Witcher 3;images/new-the-witcher-3.jpg;Steam-Hits
+Superkräfte;Teleportation;images/new-teleportation.jpg;
+Superkräfte;Fliegen;images/new-fliegen.jpg;
+Superkräfte;Supertempo;images/new-supertempo.jpg;
+Superkräfte;Portale;images/new-portale.jpg;
+Superkräfte;Schwerkraftkontrolle;images/new-schwerkraftkontrolle.jpg;
+Superkräfte;Durch Wände gehen;images/new-durch-wande-gehen.jpg;
+Superkräfte;Dimensionensprung;images/new-dimensionensprung.jpg;
+Superkräfte;Zeitlupe;images/new-zeitlupe.jpg;
+Superkräfte;Gedankenlesen;images/new-gedankenlesen.jpg;
+Superkräfte;Gedankenkontrolle;images/new-gedankenkontrolle.jpg;
+Superkräfte;Zukunft sehen;images/new-zukunft-sehen.jpg;
+Superkräfte;Erinnerungen verändern;images/new-erinnerungen-verandern.jpg;
+Superkräfte;Illusionen;images/new-illusionen.jpg;
+Superkräfte;Tierkommunikation;images/new-tierkommunikation.jpg;
+Superkräfte;Traumwandeln;images/new-traumwandeln.jpg;
+Superkräfte;Sprachen sofort lernen;images/new-sprachen-sofort-lernen.jpg;
+Superkräfte;Superkraft;images/new-superkraft.jpg;
+Superkräfte;Feuerkontrolle;images/new-feuerkontrolle.jpg;
+Superkräfte;Eiskontrolle;images/new-eiskontrolle.jpg;
+Superkräfte;Blitzkontrolle;images/new-blitzkontrolle.jpg;
+Superkräfte;Telekinese;images/new-telekinese.jpg;
+Superkräfte;Schallwellen;images/new-schallwellen.jpg;
+Superkräfte;Metallkontrolle;images/new-metallkontrolle.jpg;
+Superkräfte;Schattenkontrolle;images/new-schattenkontrolle.jpg;
+Superkräfte;Unsichtbarkeit;images/new-unsichtbarkeit.jpg;
+Superkräfte;Heilung;images/new-heilung.jpg;
+Superkräfte;Gestaltwandlung;images/new-gestaltwandlung.jpg;
+Superkräfte;Klonen;images/new-klonen.jpg;
+Superkräfte;Zeit anhalten;images/new-zeit-anhalten.jpg;
+Superkräfte;Materie erschaffen;images/new-materie-erschaffen.jpg;
+Superkräfte;Glück manipulieren;images/new-gluck-manipulieren.jpg;
+Superkräfte;Unendlicher Stauraum;images/new-unendlicher-stauraum.jpg;
+Superkräfte;Pflanzenwachstum;images/new-pflanzenwachstum.jpg;
+Superkräfte;Wasseratmung;images/new-wasseratmung.jpg;
+Superkräfte;Größenwechsel;images/new-groenwechsel.jpg;
+Superkräfte;Technopathie;images/new-technopathie.jpg;
+Superkräfte;Schmerz absorbieren;images/new-schmerz-absorbieren.jpg;
+Superkräfte;Wetterkontrolle;images/new-wetterkontrolle.jpg;
+Superkräfte;Magnetismus;images/new-magnetismus.jpg;
+Superkräfte;Lichtkontrolle;images/new-lichtkontrolle.jpg;
+Superkräfte;Elastizität;images/new-elastizitat.jpg;
+Superkräfte;Regeneration;images/new-regeneration.jpg;
+Superkräfte;Energie speichern;images/new-energie-speichern.jpg;
+Superkräfte;Geräusche kopieren;images/new-gerausche-kopieren.jpg;
+Superkräfte;Gegenstände beleben;images/new-gegenstande-beleben.jpg;
+Superkräfte;Farbwechsel;images/new-farbwechsel.jpg;
+Superkräfte;Temperaturkontrolle;images/new-temperaturkontrolle.jpg;
+Superkräfte;Unendliche Ausdauer;images/new-unendliche-ausdauer.jpg;
+Sandwich;Brioche;images/new-brioche.jpg;
+Sandwich;Ciabatta;images/new-ciabatta.jpg;
+Sandwich;Sauerteig;images/new-sauerteig.jpg;
+Sandwich;Baguette;images/new-baguette.jpg;
+Sandwich;Sesambrötchen;images/new-sesambrotchen.jpg;
+Sandwich;Vollkornbrot;images/new-vollkornbrot.jpg;
+Sandwich;Focaccia;images/new-focaccia.jpg;
+Sandwich;Kartoffelbrötchen;images/new-kartoffelbrotchen.jpg;
+Sandwich;Rindfleisch;images/new-rindfleisch.jpg;
+Sandwich;Hähnchen;images/new-hahnchen.jpg;
+Sandwich;Falafel;images/new-falafel.jpg;
+Sandwich;Thunfisch;images/new-thunfisch.jpg;
+Sandwich;Pastrami;images/new-pastrami.jpg;
+Sandwich;Tofu;images/new-tofu.jpg;
+Sandwich;Spiegelei;images/new-spiegelei.jpg;
+Sandwich;Pulled Beef;images/new-pulled-beef.jpg;
+Sandwich;Lachs;images/new-lachs.jpg;
+Sandwich;Halloumi;images/new-halloumi.jpg;
+Sandwich;Veggie Patty;images/new-veggie-patty.jpg;
+Sandwich;Truthahn;images/new-truthahn.jpg;
+Sandwich;Cheddar;images/new-cheddar.jpg;
+Sandwich;Gouda;images/new-gouda.jpg;
+Sandwich;Mozzarella;images/new-mozzarella.jpg;
+Sandwich;Emmentaler;images/new-emmentaler.jpg;
+Sandwich;Feta;images/new-feta.jpg;
+Sandwich;Provolone;images/new-provolone.jpg;
+Sandwich;Blauschimmelkäse;images/new-blauschimmelkase.jpg;
+Sandwich;Tomate;images/new-tomate.jpg;
+Sandwich;Salat;images/new-salat.jpg;
+Sandwich;Gurke;images/new-gurke.jpg;
+Sandwich;Rote Zwiebel;images/new-rote-zwiebel.jpg;
+Sandwich;Avocado;images/new-avocado.jpg;
+Sandwich;Rucola;images/new-rucola.jpg;
+Sandwich;Jalapeños;images/new-jalapenos.jpg;
+Sandwich;Paprika;images/new-paprika.jpg;
+Sandwich;Pilze;images/new-pilze.jpg;
+Sandwich;Krautsalat;images/new-krautsalat.jpg;
+Sandwich;Essiggurken;images/new-essiggurken.jpg;
+Sandwich;Mayo;images/new-mayo.jpg;
+Sandwich;Ketchup;images/new-ketchup.jpg;
+Sandwich;Senf;images/new-senf.jpg;
+Sandwich;BBQ Sauce;images/new-bbq-sauce.jpg;
+Sandwich;Aioli;images/new-aioli.jpg;
+Sandwich;Pesto;images/new-pesto.jpg;
+Sandwich;Chilisauce;images/new-chilisauce.jpg;
+Sandwich;Honigsenf;images/new-honigsenf.jpg;
+Sandwich;Trüffelmayo;images/new-truffelmayo.jpg;
+Sandwich;Burgersauce;images/new-burgersauce.jpg;
+Sandwich;Röstzwiebeln;images/new-rostzwiebeln.jpg;
+Sandwich;Kartoffelchips;images/new-kartoffelchips.jpg;
+Sandwich;Oliven;images/new-oliven.jpg;
+Sandwich;Ananas;images/new-ananas.jpg;
+Sandwich;Spinat;images/new-spinat.jpg;
+Sandwich;Basilikum;images/new-basilikum.jpg;
+Sandwich;Karamellisierte Zwiebeln;images/new-karamellisierte-zwiebeln.jpg;
+Burger;Brioche;images/new-brioche.jpg;
+Burger;Ciabatta;images/new-ciabatta.jpg;
+Burger;Sauerteig;images/new-sauerteig.jpg;
+Burger;Baguette;images/new-baguette.jpg;
+Burger;Sesambrötchen;images/new-sesambrotchen.jpg;
+Burger;Vollkornbrot;images/new-vollkornbrot.jpg;
+Burger;Focaccia;images/new-focaccia.jpg;
+Burger;Kartoffelbrötchen;images/new-kartoffelbrotchen.jpg;
+Burger;Rindfleisch;images/new-rindfleisch.jpg;
+Burger;Hähnchen;images/new-hahnchen.jpg;
+Burger;Falafel;images/new-falafel.jpg;
+Burger;Thunfisch;images/new-thunfisch.jpg;
+Burger;Pastrami;images/new-pastrami.jpg;
+Burger;Tofu;images/new-tofu.jpg;
+Burger;Spiegelei;images/new-spiegelei.jpg;
+Burger;Pulled Beef;images/new-pulled-beef.jpg;
+Burger;Lachs;images/new-lachs.jpg;
+Burger;Halloumi;images/new-halloumi.jpg;
+Burger;Veggie Patty;images/new-veggie-patty.jpg;
+Burger;Truthahn;images/new-truthahn.jpg;
+Burger;Cheddar;images/new-cheddar.jpg;
+Burger;Gouda;images/new-gouda.jpg;
+Burger;Mozzarella;images/new-mozzarella.jpg;
+Burger;Emmentaler;images/new-emmentaler.jpg;
+Burger;Feta;images/new-feta.jpg;
+Burger;Provolone;images/new-provolone.jpg;
+Burger;Blauschimmelkäse;images/new-blauschimmelkase.jpg;
+Burger;Tomate;images/new-tomate.jpg;
+Burger;Salat;images/new-salat.jpg;
+Burger;Gurke;images/new-gurke.jpg;
+Burger;Rote Zwiebel;images/new-rote-zwiebel.jpg;
+Burger;Avocado;images/new-avocado.jpg;
+Burger;Rucola;images/new-rucola.jpg;
+Burger;Jalapeños;images/new-jalapenos.jpg;
+Burger;Paprika;images/new-paprika.jpg;
+Burger;Pilze;images/new-pilze.jpg;
+Burger;Krautsalat;images/new-krautsalat.jpg;
+Burger;Essiggurken;images/new-essiggurken.jpg;
+Burger;Mayo;images/new-mayo.jpg;
+Burger;Ketchup;images/new-ketchup.jpg;
+Burger;Senf;images/new-senf.jpg;
+Burger;BBQ Sauce;images/new-bbq-sauce.jpg;
+Burger;Aioli;images/new-aioli.jpg;
+Burger;Pesto;images/new-pesto.jpg;
+Burger;Chilisauce;images/new-chilisauce.jpg;
+Burger;Honigsenf;images/new-honigsenf.jpg;
+Burger;Trüffelmayo;images/new-truffelmayo.jpg;
+Burger;Burgersauce;images/new-burgersauce.jpg;
+Burger;Röstzwiebeln;images/new-rostzwiebeln.jpg;
+Burger;Kartoffelchips;images/new-kartoffelchips.jpg;
+Burger;Oliven;images/new-oliven.jpg;
+Burger;Ananas;images/new-ananas.jpg;
+Burger;Spinat;images/new-spinat.jpg;
+Burger;Basilikum;images/new-basilikum.jpg;
+Burger;Karamellisierte Zwiebeln;images/new-karamellisierte-zwiebeln.jpg;

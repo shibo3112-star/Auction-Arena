@@ -1,0 +1,958 @@
+﻿Kategorie;Name;Position;Rating;Positionen;Current;Unterkategorie
+NBA All-Time;Magic Johnson;PG;97;PG,SG;False;
+NBA All-Time;Stephen Curry;PG;97;PG,SG;True;
+NBA All-Time;Chris Paul;PG;93;PG;False;
+NBA All-Time;Steve Nash;PG;92;PG;False;
+NBA All-Time;Oscar Robertson;PG;96;PG,SG;False;
+NBA All-Time;Isiah Thomas;PG;93;PG,SG;False;
+NBA All-Time;Jason Kidd;PG;92;PG;False;
+NBA All-Time;Russell Westbrook;PG;91;PG,SG;False;
+NBA All-Time;Damian Lillard;PG;92;PG,SG;True;
+NBA All-Time;John Stockton;PG;94;PG;False;
+NBA All-Time;Michael Jordan;SG;99;SG,SF;False;
+NBA All-Time;Kobe Bryant;SG;97;SG,SF;False;
+NBA All-Time;Dwyane Wade;SG;94;SG,PG;False;
+NBA All-Time;James Harden;SG;94;SG,PG;True;
+NBA All-Time;Klay Thompson;SG;87;SG,SF;True;
+NBA All-Time;Ray Allen;SG;90;SG;False;
+NBA All-Time;Reggie Miller;SG;91;SG,SF;False;
+NBA All-Time;Manu Ginobili;SG;89;SG,PG;False;
+NBA All-Time;Allen Iverson;SG;93;SG,PG;False;
+NBA All-Time;Tracy McGrady;SG;92;SG,SF;False;
+NBA All-Time;LeBron James;SF;99;SF,PF,PG;True;
+NBA All-Time;Larry Bird;SF;97;SF,PF;False;
+NBA All-Time;Kevin Durant;SF;96;SF,PF;True;
+NBA All-Time;Scottie Pippen;SF;93;SF,SG;False;
+NBA All-Time;Kawhi Leonard;SF;94;SF,SG;True;
+NBA All-Time;Julius Erving;SF;95;SF,SG;False;
+NBA All-Time;Carmelo Anthony;SF;91;SF,PF;False;
+NBA All-Time;Paul Pierce;SF;90;SF,SG;False;
+NBA All-Time;Jimmy Butler;SF;91;SF,SG;True;
+NBA All-Time;Paul George;SF;90;SF,SG;True;
+NBA All-Time;Tim Duncan;PF;97;PF,C;False;
+NBA All-Time;Kevin Garnett;PF;95;PF,C;False;
+NBA All-Time;Dirk Nowitzki;PF;94;PF,C;False;
+NBA All-Time;Giannis Antetokounmpo;PF;96;PF,C,SF;True;
+NBA All-Time;Karl Malone;PF;95;PF;False;
+NBA All-Time;Charles Barkley;PF;95;PF,SF;False;
+NBA All-Time;Dennis Rodman;PF;91;PF,C;False;
+NBA All-Time;Chris Bosh;PF;89;PF,C;False;
+NBA All-Time;Pau Gasol;PF;90;PF,C;False;
+NBA All-Time;Anthony Davis;PF;94;PF,C;True;
+NBA All-Time;Shaquille O’Neal;C;98;C;False;
+NBA All-Time;Kareem Abdul-Jabbar;C;98;C;False;
+NBA All-Time;Hakeem Olajuwon;C;97;C,PF;False;
+NBA All-Time;Nikola Jokic;C;97;C,PF;True;
+NBA All-Time;Bill Russell;C;97;C,PF;False;
+NBA All-Time;Wilt Chamberlain;C;98;C;False;
+NBA All-Time;Dwight Howard;C;91;C;False;
+NBA All-Time;Yao Ming;C;90;C;False;
+NBA All-Time;Ben Wallace;C;89;C;False;
+NBA All-Time;David Robinson;C;96;C,PF;False;
+NBA All-Time;Luka Doncic;PG;97;PG,SG;True;
+NBA All-Time;Shai Gilgeous-Alexander;PG;97;PG,SG;True;
+NBA All-Time;Jayson Tatum;SF;94;SF,PF;True;
+NBA All-Time;Anthony Edwards;SG;93;SG,SF;True;
+NBA All-Time;Victor Wembanyama;C;95;C,PF;True;
+NBA All-Time;Joel Embiid;C;94;C;True;
+NBA All-Time;Devin Booker;SG;92;SG,PG;True;
+NBA All-Time;Jalen Brunson;PG;93;PG;True;
+NBA All-Time;Tyrese Haliburton;PG;91;PG;True;
+NBA All-Time;Donovan Mitchell;SG;92;SG,PG;True;
+NBA All-Time;Jaylen Brown;SF;92;SF,SG;True;
+NBA All-Time;Bam Adebayo;C;89;C,PF;True;
+NBA All-Time;Karl-Anthony Towns;C;91;C,PF;True;
+NBA All-Time;Paolo Banchero;PF;89;PF,SF;True;
+NBA All-Time;Evan Mobley;PF;89;PF,C;True;
+NBA All-Time;Cade Cunningham;PG;91;PG,SG;True;
+NBA All-Time;Jalen Williams;SF;90;SF,PF;True;
+NBA All-Time;Alperen Sengun;C;90;C;True;
+NBA All-Time;Franz Wagner;SF;89;SF,PF;True;
+NBA All-Time;Scottie Barnes;PF;88;PF,SF;True;
+NBA All-Time;Jaren Jackson Jr.;PF;89;PF,C;True;
+NBA All-Time;De’Aaron Fox;PG;90;PG;True;
+NBA All-Time;Trae Young;PG;91;PG;True;
+NBA All-Time;Darius Garland;PG;88;PG;True;
+NBA All-Time;Desmond Bane;SG;87;SG,SF;True;
+NBA All-Time;Jamal Murray;PG;89;PG,SG;True;
+NBA All-Time;Chet Holmgren;C;89;C,PF;True;
+NBA All-Time;Amen Thompson;SF;88;SF,SG,PG;True;
+NBA All-Time;Tyrese Maxey;PG;91;PG,SG;True;
+NBA All-Time;Pascal Siakam;PF;89;PF,SF;True;
+Fußball All-Time;Neuer;TW;97;TW;;
+Fußball All-Time;Buffon;TW;97;TW;;
+Fußball All-Time;Casillas;TW;95;TW;;
+Fußball All-Time;Yashin;TW;98;TW;;
+Fußball All-Time;Kahn;TW;95;TW;;
+Fußball All-Time;Cech;TW;93;TW;;
+Fußball All-Time;Van der Sar;TW;93;TW;;
+Fußball All-Time;Courtois;TW;94;TW;;
+Fußball All-Time;Alisson;TW;93;TW;;
+Fußball All-Time;Dida;TW;90;TW;;
+Fußball All-Time;De Gea;TW;90;TW;;
+Fußball All-Time;Oblak;TW;92;TW;;
+Fußball All-Time;Maldini;LV;97;LV,IV;;
+Fußball All-Time;Beckenbauer;IV;97;IV,ZDM;;
+Fußball All-Time;Ramos;IV;95;IV,RV;;
+Fußball All-Time;Puyol;IV;93;IV,RV;;
+Fußball All-Time;Cannavaro;IV;94;IV;;
+Fußball All-Time;Nesta;IV;94;IV;;
+Fußball All-Time;Van Dijk;IV;94;IV;;
+Fußball All-Time;Roberto Carlos;LV;94;LV;;
+Fußball All-Time;Cafu;RV;94;RV;;
+Fußball All-Time;Lahm;RV;94;RV,LV,ZDM;;
+Fußball All-Time;Dani Alves;RV;93;RV;;
+Fußball All-Time;Marcelo;LV;92;LV;;
+Fußball All-Time;Piqué;IV;91;IV;;
+Fußball All-Time;Terry;IV;92;IV;;
+Fußball All-Time;Ferdinand;IV;93;IV;;
+Fußball All-Time;Zanetti;RV;93;RV,LV;;
+Fußball All-Time;Chiellini;IV;92;IV,LV;;
+Fußball All-Time;Ashley Cole;LV;91;LV;;
+Fußball All-Time;Thuram;RV;94;RV,IV;;
+Fußball All-Time;Koeman;IV;93;IV,ZDM;;
+Fußball All-Time;Zidane;ZOM;97;ZOM,ZM;;
+Fußball All-Time;Maradona;ZOM;98;ZOM,ST;;
+Fußball All-Time;Xavi;ZM;96;ZM,ZDM;;
+Fußball All-Time;Iniesta;ZM;96;ZM,ZOM,LW;;
+Fußball All-Time;Modric;ZM;95;ZM,ZOM;;
+Fußball All-Time;Kroos;ZM;94;ZM,ZDM;;
+Fußball All-Time;De Bruyne;ZOM;95;ZOM,ZM,RW;;
+Fußball All-Time;Pirlo;ZDM;94;ZDM,ZM;;
+Fußball All-Time;Gerrard;ZM;93;ZM,ZDM,ZOM;;
+Fußball All-Time;Lampard;ZM;93;ZM,ZOM;;
+Fußball All-Time;Scholes;ZM;92;ZM,ZOM;;
+Fußball All-Time;Vieira;ZDM;93;ZDM,ZM;;
+Fußball All-Time;Busquets;ZDM;94;ZDM;;
+Fußball All-Time;Kaká;ZOM;94;ZOM,ST;;
+Fußball All-Time;Kanté;ZDM;93;ZDM,ZM;;
+Fußball All-Time;Özil;ZOM;92;ZOM,RW;;
+Fußball All-Time;Beckham;RW;92;RW,ZM;;
+Fußball All-Time;Schweinsteiger;ZM;92;ZM,ZDM;;
+Fußball All-Time;Matthäus;ZM;96;ZM,ZDM,IV;;
+Fußball All-Time;Platini;ZOM;97;ZOM,ZM;;
+Fußball All-Time;Messi;RW;99;RW,ST,ZOM;;
+Fußball All-Time;Cristiano Ronaldo;LW;98;LW,ST,RW;;
+Fußball All-Time;Pelé;ST;98;ST,ZOM;;
+Fußball All-Time;Ronaldo Nazário;ST;97;ST;;
+Fußball All-Time;Cruyff;ST;97;ST,ZOM,LW;;
+Fußball All-Time;Ronaldinho;LW;96;LW,ZOM;;
+Fußball All-Time;Henry;ST;94;ST,LW;;
+Fußball All-Time;Neymar;LW;94;LW,ZOM,RW;;
+Fußball All-Time;Mbappé;ST;95;ST,LW,RW;;
+Fußball All-Time;Haaland;ST;94;ST;;
+Fußball All-Time;Lewandowski;ST;94;ST;;
+Fußball All-Time;Suárez;ST;94;ST;;
+Fußball All-Time;Benzema;ST;93;ST,ZOM;;
+Fußball All-Time;Salah;RW;94;RW,ST;;
+Fußball All-Time;Robben;RW;92;RW,LW;;
+Fußball All-Time;Ribéry;LW;92;LW,RW;;
+Fußball All-Time;Eto’o;ST;92;ST,RW;;
+Fußball All-Time;Drogba;ST;92;ST;;
+Fußball All-Time;Rooney;ST;93;ST,ZOM;;
+Fußball All-Time;Gerd Müller;ST;96;ST;;
+Anime Battle;Goku;Kämpfer;99;;;Dragon Ball
+Anime Battle;Vegeta;Kämpfer;97;;;Dragon Ball
+Anime Battle;Broly;Kämpfer;98;;;Dragon Ball
+Anime Battle;Beerus;Magier;99;;;Dragon Ball
+Anime Battle;Gohan;Kämpfer;96;;;Dragon Ball
+Anime Battle;Trunks;Magier;95;;;Dragon Ball
+Anime Battle;Piccolo;Taktiker;94;;;Dragon Ball
+Anime Battle;Frieza;Assassine;93;;;Dragon Ball
+Anime Battle;Cell;Allrounder;92;;;Dragon Ball
+Anime Battle;Majin Buu;Kämpfer;91;;;Dragon Ball
+Anime Battle;Whis;Magier;90;;;Dragon Ball
+Anime Battle;Jiren;Taktiker;89;;;Dragon Ball
+Anime Battle;Hit;Assassine;88;;;Dragon Ball
+Anime Battle;Android 17;Allrounder;87;;;Dragon Ball
+Anime Battle;Android 18;Kämpfer;86;;;Dragon Ball
+Anime Battle;Gotenks;Magier;85;;;Dragon Ball
+Anime Battle;Kefla;Taktiker;84;;;Dragon Ball
+Anime Battle;Toppo;Assassine;83;;;Dragon Ball
+Anime Battle;Krillin;Allrounder;82;;;Dragon Ball
+Anime Battle;Tien;Kämpfer;81;;;Dragon Ball
+Anime Battle;Master Roshi;Magier;80;;;Dragon Ball
+Anime Battle;Granolah;Taktiker;79;;;Dragon Ball
+Anime Battle;Luffy;Kämpfer;93;;;One Piece
+Anime Battle;Zoro;Kämpfer;89;;;One Piece
+Anime Battle;Law;Magier;90;;;One Piece
+Anime Battle;Shanks;Allrounder;93;;;One Piece
+Anime Battle;Sanji;Kämpfer;96;;;One Piece
+Anime Battle;Kaido;Magier;95;;;One Piece
+Anime Battle;Big Mom;Taktiker;94;;;One Piece
+Anime Battle;Whitebeard;Assassine;93;;;One Piece
+Anime Battle;Blackbeard;Allrounder;92;;;One Piece
+Anime Battle;Akainu;Kämpfer;91;;;One Piece
+Anime Battle;Aokiji;Magier;90;;;One Piece
+Anime Battle;Kizaru;Taktiker;89;;;One Piece
+Anime Battle;Mihawk;Assassine;88;;;One Piece
+Anime Battle;Rayleigh;Allrounder;87;;;One Piece
+Anime Battle;Roger;Kämpfer;86;;;One Piece
+Anime Battle;Sabo;Magier;85;;;One Piece
+Anime Battle;Marco;Taktiker;84;;;One Piece
+Anime Battle;Kid;Assassine;83;;;One Piece
+Anime Battle;Yamato;Allrounder;82;;;One Piece
+Anime Battle;Katakuri;Kämpfer;81;;;One Piece
+Anime Battle;King;Magier;80;;;One Piece
+Anime Battle;Boa Hancock;Taktiker;79;;;One Piece
+Anime Battle;Madara;Magier;95;;;Naruto
+Anime Battle;Sasuke;Taktiker;94;;;Naruto
+Anime Battle;Itachi;Taktiker;91;;;Naruto
+Anime Battle;Kakashi;Taktiker;90;;;Naruto
+Anime Battle;Minato;Assassine;91;;;Naruto
+Anime Battle;Naruto;Allrounder;94;;;Naruto
+Anime Battle;Hashirama;Kämpfer;96;;;Naruto
+Anime Battle;Tobirama;Magier;95;;;Naruto
+Anime Battle;Hiruzen;Taktiker;94;;;Naruto
+Anime Battle;Jiraiya;Assassine;93;;;Naruto
+Anime Battle;Tsunade;Allrounder;92;;;Naruto
+Anime Battle;Orochimaru;Kämpfer;91;;;Naruto
+Anime Battle;Pain;Magier;90;;;Naruto
+Anime Battle;Obito;Taktiker;89;;;Naruto
+Anime Battle;Kaguya;Assassine;88;;;Naruto
+Anime Battle;Gaara;Allrounder;87;;;Naruto
+Anime Battle;Rock Lee;Kämpfer;86;;;Naruto
+Anime Battle;Might Guy;Magier;85;;;Naruto
+Anime Battle;Killer Bee;Taktiker;84;;;Naruto
+Anime Battle;Deidara;Assassine;83;;;Naruto
+Anime Battle;Sasori;Allrounder;82;;;Naruto
+Anime Battle;Neji;Kämpfer;81;;;Naruto
+Anime Battle;Tanjiro;Kämpfer;78;;;Demon Slayer
+Anime Battle;Yoriichi;Assassine;86;;;Demon Slayer
+Anime Battle;Muzan;Kämpfer;96;;;Demon Slayer
+Anime Battle;Kokushibo;Magier;95;;;Demon Slayer
+Anime Battle;Doma;Taktiker;94;;;Demon Slayer
+Anime Battle;Akaza;Assassine;93;;;Demon Slayer
+Anime Battle;Hantengu;Allrounder;92;;;Demon Slayer
+Anime Battle;Gyokko;Kämpfer;91;;;Demon Slayer
+Anime Battle;Gyutaro;Magier;90;;;Demon Slayer
+Anime Battle;Daki;Taktiker;89;;;Demon Slayer
+Anime Battle;Giyu;Assassine;88;;;Demon Slayer
+Anime Battle;Rengoku;Allrounder;87;;;Demon Slayer
+Anime Battle;Sanemi;Kämpfer;86;;;Demon Slayer
+Anime Battle;Gyomei;Magier;85;;;Demon Slayer
+Anime Battle;Muichiro;Taktiker;84;;;Demon Slayer
+Anime Battle;Obanai;Assassine;83;;;Demon Slayer
+Anime Battle;Mitsuri;Allrounder;82;;;Demon Slayer
+Anime Battle;Shinobu;Kämpfer;81;;;Demon Slayer
+Anime Battle;Zenitsu;Magier;80;;;Demon Slayer
+Anime Battle;Inosuke;Taktiker;79;;;Demon Slayer
+Anime Battle;Nezuko;Assassine;78;;;Demon Slayer
+Anime Battle;Kanao;Allrounder;77;;;Demon Slayer
+Anime Battle;Dio;Taktiker;88;;;JoJo's Bizarre Adventure
+Anime Battle;Jotaro;Allrounder;89;;;JoJo's Bizarre Adventure
+Anime Battle;Joseph Joestar;Kämpfer;96;;;JoJo's Bizarre Adventure
+Anime Battle;Jonathan Joestar;Magier;95;;;JoJo's Bizarre Adventure
+Anime Battle;Josuke Higashikata;Taktiker;94;;;JoJo's Bizarre Adventure
+Anime Battle;Giorno Giovanna;Assassine;93;;;JoJo's Bizarre Adventure
+Anime Battle;Jolyne Cujoh;Allrounder;92;;;JoJo's Bizarre Adventure
+Anime Battle;Johnny Joestar;Kämpfer;91;;;JoJo's Bizarre Adventure
+Anime Battle;Funny Valentine;Magier;90;;;JoJo's Bizarre Adventure
+Anime Battle;Enrico Pucci;Taktiker;89;;;JoJo's Bizarre Adventure
+Anime Battle;Yoshikage Kira;Assassine;88;;;JoJo's Bizarre Adventure
+Anime Battle;Diavolo;Allrounder;87;;;JoJo's Bizarre Adventure
+Anime Battle;Bruno Bucciarati;Kämpfer;86;;;JoJo's Bizarre Adventure
+Anime Battle;Guido Mista;Magier;85;;;JoJo's Bizarre Adventure
+Anime Battle;Jean Pierre Polnareff;Taktiker;84;;;JoJo's Bizarre Adventure
+Anime Battle;Noriaki Kakyoin;Assassine;83;;;JoJo's Bizarre Adventure
+Anime Battle;Muhammad Avdol;Allrounder;82;;;JoJo's Bizarre Adventure
+Anime Battle;Rohan Kishibe;Kämpfer;81;;;JoJo's Bizarre Adventure
+Anime Battle;Kars;Magier;80;;;JoJo's Bizarre Adventure
+Anime Battle;Wamuu;Taktiker;79;;;JoJo's Bizarre Adventure
+Anime Battle;Weather Report;Assassine;78;;;JoJo's Bizarre Adventure
+Anime Battle;Diego Brando;Allrounder;77;;;JoJo's Bizarre Adventure
+Anime Battle;Gojo;Magier;95;;;Jujutsu Kaisen
+Anime Battle;Sukuna;Magier;95;;;Jujutsu Kaisen
+Anime Battle;Toji;Assassine;87;;;Jujutsu Kaisen
+Anime Battle;Yuji Itadori;Kämpfer;96;;;Jujutsu Kaisen
+Anime Battle;Yuta Okkotsu;Magier;95;;;Jujutsu Kaisen
+Anime Battle;Kenjaku;Taktiker;94;;;Jujutsu Kaisen
+Anime Battle;Geto;Assassine;93;;;Jujutsu Kaisen
+Anime Battle;Maki Zenin;Allrounder;92;;;Jujutsu Kaisen
+Anime Battle;Megumi Fushiguro;Kämpfer;91;;;Jujutsu Kaisen
+Anime Battle;Hakari;Magier;90;;;Jujutsu Kaisen
+Anime Battle;Kashimo;Taktiker;89;;;Jujutsu Kaisen
+Anime Battle;Mahito;Assassine;88;;;Jujutsu Kaisen
+Anime Battle;Jogo;Allrounder;87;;;Jujutsu Kaisen
+Anime Battle;Hanami;Kämpfer;86;;;Jujutsu Kaisen
+Anime Battle;Dagon;Magier;85;;;Jujutsu Kaisen
+Anime Battle;Choso;Taktiker;84;;;Jujutsu Kaisen
+Anime Battle;Nanami;Assassine;83;;;Jujutsu Kaisen
+Anime Battle;Todo;Allrounder;82;;;Jujutsu Kaisen
+Anime Battle;Naobito;Kämpfer;81;;;Jujutsu Kaisen
+Anime Battle;Naoya;Magier;80;;;Jujutsu Kaisen
+Anime Battle;Uraume;Taktiker;79;;;Jujutsu Kaisen
+Anime Battle;Hiromi Higuruma;Assassine;78;;;Jujutsu Kaisen
+Anime Battle;Gon;Kämpfer;87;;;Hunter × Hunter
+Anime Battle;Chrollo;Taktiker;88;;;Hunter × Hunter
+Anime Battle;Killua;Assassine;85;;;Hunter × Hunter
+Anime Battle;Hisoka;Assassine;86;;;Hunter × Hunter
+Anime Battle;Meruem;Allrounder;92;;;Hunter × Hunter
+Anime Battle;Netero;Kämpfer;96;;;Hunter × Hunter
+Anime Battle;Pitou;Magier;95;;;Hunter × Hunter
+Anime Battle;Pouf;Taktiker;94;;;Hunter × Hunter
+Anime Battle;Youpi;Assassine;93;;;Hunter × Hunter
+Anime Battle;Adult Gon;Allrounder;92;;;Hunter × Hunter
+Anime Battle;Ging Freecss;Kämpfer;91;;;Hunter × Hunter
+Anime Battle;Silva Zoldyck;Magier;90;;;Hunter × Hunter
+Anime Battle;Zeno Zoldyck;Taktiker;89;;;Hunter × Hunter
+Anime Battle;Illumi;Assassine;88;;;Hunter × Hunter
+Anime Battle;Kurapika;Allrounder;87;;;Hunter × Hunter
+Anime Battle;Leorio;Kämpfer;86;;;Hunter × Hunter
+Anime Battle;Biscuit;Magier;85;;;Hunter × Hunter
+Anime Battle;Feitan;Taktiker;84;;;Hunter × Hunter
+Anime Battle;Phinks;Assassine;83;;;Hunter × Hunter
+Anime Battle;Uvogin;Allrounder;82;;;Hunter × Hunter
+Anime Battle;Morel;Kämpfer;81;;;Hunter × Hunter
+Anime Battle;Knov;Magier;80;;;Hunter × Hunter
+Anime Battle;Razor;Taktiker;79;;;Hunter × Hunter
+Anime Battle;Knuckle;Assassine;78;;;Hunter × Hunter
+Pokémon;Charizard;Feuer;86;;;
+Pokémon;Ho-Oh;Feuer;97;;;
+Pokémon;Moltres;Feuer;90;;;
+Pokémon;Infernape;Feuer;87;;;
+Pokémon;Kyogre;Wasser;98;;;
+Pokémon;Greninja;Wasser;89;;;
+Pokémon;Blastoise;Wasser;84;;;
+Pokémon;Gyarados;Wasser;90;;;
+Pokémon;Lapras;Wasser;82;;;
+Pokémon;Rayquaza;Drache;99;;;
+Pokémon;Garchomp;Drache;94;;;
+Pokémon;Dragonite;Drache;93;;;
+Pokémon;Salamence;Drache;93;;;
+Pokémon;Hydreigon;Drache;93;;;
+Pokémon;Mewtwo;Psycho;98;;;
+Pokémon;Lugia;Psycho;97;;;
+Pokémon;Alakazam;Psycho;87;;;
+Pokémon;Espeon;Psycho;85;;;
+Pokémon;Gardevoir;Psycho;88;;;
+Pokémon;Pikachu;Elektro;76;;;
+Pokémon;Zapdos;Elektro;92;;;
+Pokémon;Jolteon;Elektro;84;;;
+Pokémon;Raikou;Elektro;91;;;
+Pokémon;Gengar;Geist;88;;;
+Pokémon;Mimikyu;Geist;86;;;
+Pokémon;Giratina;Geist;98;;;
+Pokémon;Chandelure;Geist;88;;;
+Pokémon;Metagross;Stahl;93;;;
+Pokémon;Scizor;Stahl;90;;;
+Pokémon;Lucario;Stahl;87;;;
+Pokémon;Corviknight;Stahl;87;;;
+Pokémon;Excadrill;Stahl;89;;;
+Pokémon;Arceus;Andere;99;;;
+Pokémon;Tyranitar;Andere;93;;;
+Pokémon;Snorlax;Andere;88;;;
+Pokémon;Groudon;Andere;98;;;
+Pokémon;Venusaur;Andere;85;;;
+Pokémon;Umbreon;Andere;85;;;
+Pokémon;Sylveon;Andere;86;;;
+Pokémon;Articuno;Andere;89;;;
+Pokémon;Togekiss;Andere;88;;;
+Pokémon;Weavile;Andere;88;;;
+Superhelden;Superman;Power;99;;;
+Superhelden;Thor;Power;98;;;
+Superhelden;Hulk;Power;97;;;
+Superhelden;Wonder Woman;Power;96;;;
+Superhelden;Wolverine;Power;90;;;
+Superhelden;Aquaman;Power;88;;;
+Superhelden;Deadpool;Power;86;;;
+Superhelden;Batman;Strategie;90;;;
+Superhelden;Captain America;Strategie;87;;;
+Superhelden;Black Panther;Strategie;89;;;
+Superhelden;Daredevil;Strategie;79;;;
+Superhelden;Black Widow;Strategie;79;;;
+Superhelden;Hawkeye;Strategie;77;;;
+Superhelden;Doctor Strange;Magie;98;;;
+Superhelden;Scarlet Witch;Magie;99;;;
+Superhelden;Zatanna;Magie;95;;;
+Superhelden;Shazam;Magie;96;;;
+Superhelden;Raven;Magie;96;;;
+Superhelden;Iron Man;Technik;94;;;
+Superhelden;Vision;Technik;93;;;
+Superhelden;Cyborg;Technik;89;;;
+Superhelden;Ant-Man;Technik;85;;;
+Superhelden;Flash;Tempo;97;;;
+Superhelden;Spider-Man;Tempo;89;;;
+Superhelden;Quicksilver;Tempo;88;;;
+Superhelden;Nightwing;Tempo;83;;;
+Superhelden;Green Lantern;Energie;94;;;
+Superhelden;Captain Marvel;Energie;97;;;
+Superhelden;Silver Surfer;Energie;98;;;
+Superhelden;Storm;Energie;94;;;
+Superhelden;Jean Grey;Energie;99;;;
+Superhelden;Professor X;Energie;96;;;
+Superhelden;Martian Manhunter;Energie;96;;;
+Superhelden;Cyclops;Energie;87;;;
+Musik;Tupac;Lyrics;98;;;US-Rap
+Musik;Nas;Lyrics;98;;;US-Rap
+Musik;Kendrick Lamar;Lyrics;98;;;US-Rap
+Musik;J. Cole;Lyrics;94;;;US-Rap
+Musik;Ice Cube;Lyrics;94;;;US-Rap
+Musik;Pusha T;Lyrics;93;;;US-Rap
+Musik;DMX;Lyrics;93;;;US-Rap
+Musik;Lupe Fiasco;Lyrics;94;;;US-Rap
+Musik;The Notorious B.I.G.;Flow;98;;;US-Rap
+Musik;André 3000;Flow;97;;;US-Rap
+Musik;Snoop Dogg;Flow;93;;;US-Rap
+Musik;Young Thug;Flow;92;;;US-Rap
+Musik;A$AP Rocky;Flow;89;;;US-Rap
+Musik;Method Man;Flow;93;;;US-Rap
+Musik;JID;Flow;93;;;US-Rap
+Musik;Future;Flow;92;;;US-Rap
+Musik;Eminem;Technik;98;;;US-Rap
+Musik;Lil Wayne;Technik;96;;;US-Rap
+Musik;Rakim;Technik;96;;;US-Rap
+Musik;MF DOOM;Technik;96;;;US-Rap
+Musik;Big L;Technik;94;;;US-Rap
+Musik;Busta Rhymes;Technik;94;;;US-Rap
+Musik;Nicki Minaj;Technik;94;;;US-Rap
+Musik;Big Pun;Technik;94;;;US-Rap
+Musik;Denzel Curry;Technik;90;;;US-Rap
+Musik;Drake;Hits;95;;;US-Rap
+Musik;50 Cent;Hits;92;;;US-Rap
+Musik;Jay-Z;Hits;97;;;US-Rap
+Musik;21 Savage;Hits;88;;;US-Rap
+Musik;Kid Cudi;Hits;89;;;US-Rap
+Musik;Pop Smoke;Hits;87;;;US-Rap
+Musik;Juice WRLD;Hits;91;;;US-Rap
+Musik;Lil Uzi Vert;Hits;89;;;US-Rap
+Musik;Kanye West;Produktion;97;;;US-Rap
+Musik;Dr. Dre;Produktion;97;;;US-Rap
+Musik;Travis Scott;Produktion;92;;;US-Rap
+Musik;Tyler the Creator;Produktion;94;;;US-Rap
+Musik;Missy Elliott;Produktion;96;;;US-Rap
+Musik;Mac Miller;Produktion;91;;;US-Rap
+Musik;Pharrell Williams;Produktion;95;;;US-Rap
+Musik;Lauryn Hill;Produktion;97;;;US-Rap
+Musik;Whitney Houston;Gesang;99;;;R&B
+Musik;Aretha Franklin;Gesang;99;;;R&B
+Musik;Mariah Carey;Gesang;98;;;R&B
+Musik;Céline Dion;Gesang;97;;;Pop
+Musik;Adele;Gesang;95;;;Pop
+Musik;Amy Winehouse;Gesang;96;;;R&B
+Musik;Stevie Wonder;Gesang;98;;;R&B
+Musik;Frank Sinatra;Gesang;97;;;Pop
+Musik;Freddie Mercury;Gesang;99;;;Pop
+Musik;John Lennon;Songwriting;98;;;Pop
+Musik;Paul McCartney;Songwriting;98;;;Pop
+Musik;Taylor Swift;Songwriting;95;;;Pop
+Musik;Billy Joel;Songwriting;94;;;Pop
+Musik;Ed Sheeran;Songwriting;91;;;Pop
+Musik;Michael Jackson;Performance;99;;;Pop
+Musik;Prince;Performance;99;;;R&B
+Musik;Beyoncé;Performance;98;;;R&B
+Musik;Elvis Presley;Performance;98;;;Pop
+Musik;Madonna;Performance;97;;;Pop
+Musik;Bruno Mars;Performance;95;;;R&B
+Musik;Lady Gaga;Performance;96;;;Pop
+Musik;The Weeknd;Performance;95;;;R&B
+Musik;Rihanna;Performance;95;;;R&B
+Musik;Elton John;Instrumente;97;;;Pop
+Musik;David Bowie;Instrumente;98;;;Pop
+Musik;Quincy Jones;Produktion;99;;;Pop
+Musik;Daft Punk;Produktion;97;;;Pop
+Musik;Timbaland;Produktion;95;;;R&B
+Musik;Max Martin;Produktion;96;;;Pop
+Musik;Avicii;Produktion;94;;;Pop
+Musik;David Guetta;Produktion;92;;;Pop
+Musik;Usher;Gesang;95;;;R&B
+Musik;Chris Brown;Songwriting;94;;;R&B
+Musik;Frank Ocean;Performance;93;;;R&B
+Musik;SZA;Produktion;92;;;R&B
+Musik;Alicia Keys;Hits;91;;;R&B
+Musik;Mary J. Blige;Gesang;90;;;R&B
+Musik;Aaliyah;Songwriting;89;;;R&B
+Musik;Ne-Yo;Performance;88;;;R&B
+Musik;John Legend;Produktion;87;;;R&B
+Musik;Miguel;Hits;86;;;R&B
+Musik;Daniel Caesar;Gesang;95;;;R&B
+Musik;Giveon;Songwriting;94;;;R&B
+Musik;H.E.R.;Performance;93;;;R&B
+Musik;TLC;Produktion;92;;;R&B
+Musik;Destiny’s Child;Hits;91;;;R&B
+Musik;Janet Jackson;Gesang;90;;;R&B
+Musik;D’Angelo;Songwriting;89;;;R&B
+Musik;Erykah Badu;Performance;88;;;R&B
+Musik;Maxwell;Produktion;87;;;R&B
+Musik;PARTYNEXTDOOR;Hits;86;;;R&B
+Musik;Bad Bunny;Gesang;95;;;Pop
+Musik;BTS;Songwriting;94;;;Pop
+Musik;BLACKPINK;Performance;93;;;Pop
+Musik;Shakira;Produktion;92;;;Pop
+Musik;Dua Lipa;Hits;91;;;Pop
+Musik;Ariana Grande;Gesang;90;;;Pop
+Musik;Justin Bieber;Songwriting;89;;;Pop
+Musik;Billie Eilish;Performance;88;;;Pop
+Musik;Harry Styles;Produktion;87;;;Pop
+Musik;Selena Gomez;Hits;86;;;Pop
+Musik;Miley Cyrus;Gesang;95;;;Pop
+Musik;Olivia Rodrigo;Songwriting;94;;;Pop
+Musik;Doja Cat;Performance;93;;;Pop
+Musik;Edith Piaf;Produktion;92;;;Pop
+Musik;ABBA;Hits;91;;;Pop
+Musik;Coldplay;Gesang;90;;;Pop
+Musik;Queen;Songwriting;89;;;Pop
+Musik;Justin Timberlake;Performance;88;;;Pop
+Musik;Enrique Iglesias;Produktion;87;;;Pop
+Musik;Karol G;Hits;86;;;Pop
+Musik;J Balvin;Gesang;95;;;Pop
+Musik;Rosalía;Songwriting;94;;;Pop
+Musik;Post Malone;Performance;93;;;Pop
+Musik;Imagine Dragons;Produktion;92;;;Pop
+Musik;Sam Smith;Hits;91;;;Pop
+Deutschrap;Samy Deluxe;Lyrics;97;;;
+Deutschrap;Kool Savas;Lyrics;97;;;
+Deutschrap;OG Keemo;Lyrics;96;;;
+Deutschrap;Marteria;Lyrics;93;;;
+Deutschrap;Prinz Pi;Lyrics;91;;;
+Deutschrap;Disarstar;Lyrics;89;;;
+Deutschrap;K.I.Z;Lyrics;94;;;
+Deutschrap;Haftbefehl;Flow;96;;;
+Deutschrap;SSIO;Flow;94;;;
+Deutschrap;Genetikk;Flow;91;;;
+Deutschrap;Luciano;Flow;92;;;
+Deutschrap;Shindy;Flow;94;;;
+Deutschrap;Nimo;Flow;88;;;
+Deutschrap;Azad;Flow;93;;;
+Deutschrap;Kollegah;Technik;97;;;
+Deutschrap;Farid Bang;Technik;92;;;
+Deutschrap;PA Sports;Technik;92;;;
+Deutschrap;Favorite;Technik;90;;;
+Deutschrap;Asche;Technik;91;;;
+Deutschrap;Sun Diego;Technik;94;;;
+Deutschrap;Alligatoah;Technik;95;;;
+Deutschrap;Capital Bra;Hits;92;;;
+Deutschrap;Apache 207;Hits;94;;;
+Deutschrap;Bonez MC;Hits;92;;;
+Deutschrap;RAF Camora;Hits;95;;;
+Deutschrap;Sido;Hits;95;;;
+Deutschrap;Bushido;Hits;94;;;
+Deutschrap;Cro;Hits;93;;;
+Deutschrap;Ufo361;Stil;93;;;
+Deutschrap;RIN;Stil;91;;;
+Deutschrap;Pashanim;Stil;90;;;
+Deutschrap;Yung Hurn;Stil;87;;;
+Deutschrap;Trettmann;Stil;94;;;
+Deutschrap;Azet;Stil;88;;;
+Deutschrap;Celo & Abdi;Stil;92;;;
+Deutschrap;Reezy;Stil;88;;;Deutschrap
+Celebritys;Leonardo DiCaprio;Schauspiel;82;;;Schauspieler
+Celebritys;Brad Pitt;Schauspiel;98;;;Schauspieler
+Celebritys;Tom Cruise;Schauspiel;89;;;Schauspieler
+Celebritys;Zendaya;Schauspiel;93;;;Schauspieler
+Celebritys;Margot Robbie;Schauspiel;89;;;Schauspieler
+Celebritys;Denzel Washington;Schauspiel;83;;;Schauspieler
+Celebritys;Keanu Reeves;Schauspiel;85;;;Schauspieler
+Celebritys;Jackie Chan;Schauspiel;91;;;Schauspieler
+Celebritys;Ryan Gosling;Schauspiel;82;;;Schauspieler
+Celebritys;Emma Stone;Schauspiel;87;;;Schauspieler
+Celebritys;Scarlett Johansson;Schauspiel;85;;;Schauspieler
+Celebritys;Will Smith;Schauspiel;84;;;Schauspieler
+Celebritys;Samuel L. Jackson;Schauspiel;98;;;Schauspieler
+Celebritys;Robert De Niro;Schauspiel;85;;;Schauspieler
+Celebritys;Al Pacino;Schauspiel;87;;;Schauspieler
+Celebritys;Johnny Depp;Schauspiel;96;;;Schauspieler
+Celebritys;Naomi Campbell;Mode;96;;;Models
+Celebritys;Bella Hadid;Mode;83;;;Models
+Celebritys;Gigi Hadid;Mode;89;;;Models
+Celebritys;Kate Moss;Mode;95;;;Models
+Celebritys;Adriana Lima;Mode;88;;;Models
+Celebritys;Tyra Banks;Mode;93;;;Models
+Celebritys;Cindy Crawford;Mode;87;;;Models
+Celebritys;Heidi Klum;Mode;90;;;Models
+Celebritys;Kendall Jenner;Mode;84;;;Models
+Celebritys;Cara Delevingne;Mode;92;;;Models
+Celebritys;Christopher Nolan;Regie;82;;;Regisseure
+Celebritys;Steven Spielberg;Regie;88;;;Regisseure
+Celebritys;Martin Scorsese;Regie;94;;;Regisseure
+Celebritys;Quentin Tarantino;Regie;86;;;Regisseure
+Celebritys;James Cameron;Regie;89;;;Regisseure
+Celebritys;Hayao Miyazaki;Regie;97;;;Regisseure
+Celebritys;Wes Anderson;Regie;85;;;Regisseure
+Celebritys;Greta Gerwig;Regie;92;;;Regisseure
+Celebritys;Denis Villeneuve;Regie;86;;;Regisseure
+Celebritys;Bong Joon-ho;Regie;89;;;Regisseure
+Celebritys;MrBeast;Bekanntheit;90;;;
+Celebritys;Oprah Winfrey;Bekanntheit;90;;;
+Celebritys;Gordon Ramsay;Bekanntheit;90;;;
+Celebritys;David Beckham;Bekanntheit;90;;;
+Celebritys;Cristiano Ronaldo;Bekanntheit;90;;;
+Celebritys;Lionel Messi;Bekanntheit;90;;;
+Celebritys;Kim Kardashian;Bekanntheit;90;;;
+Celebritys;Usain Bolt;Bekanntheit;90;;;
+Celebritys;Serena Williams;Bekanntheit;90;;;
+Celebritys;Elon Musk;Bekanntheit;90;;;
+Celebritys;David Attenborough;Bekanntheit;90;;;
+Celebritys;Tupac;Lyrics;98;;;US-Rap
+Celebritys;Nas;Lyrics;98;;;US-Rap
+Celebritys;Kendrick Lamar;Lyrics;98;;;US-Rap
+Celebritys;J. Cole;Lyrics;94;;;US-Rap
+Celebritys;Ice Cube;Lyrics;94;;;US-Rap
+Celebritys;Pusha T;Lyrics;93;;;US-Rap
+Celebritys;DMX;Lyrics;93;;;US-Rap
+Celebritys;Lupe Fiasco;Lyrics;94;;;US-Rap
+Celebritys;The Notorious B.I.G.;Flow;98;;;US-Rap
+Celebritys;André 3000;Flow;97;;;US-Rap
+Celebritys;Snoop Dogg;Flow;93;;;US-Rap
+Celebritys;Young Thug;Flow;92;;;US-Rap
+Celebritys;A$AP Rocky;Flow;89;;;US-Rap
+Celebritys;Method Man;Flow;93;;;US-Rap
+Celebritys;JID;Flow;93;;;US-Rap
+Celebritys;Future;Flow;92;;;US-Rap
+Celebritys;Eminem;Technik;98;;;US-Rap
+Celebritys;Lil Wayne;Technik;96;;;US-Rap
+Celebritys;Rakim;Technik;96;;;US-Rap
+Celebritys;MF DOOM;Technik;96;;;US-Rap
+Celebritys;Big L;Technik;94;;;US-Rap
+Celebritys;Busta Rhymes;Technik;94;;;US-Rap
+Celebritys;Nicki Minaj;Technik;94;;;US-Rap
+Celebritys;Big Pun;Technik;94;;;US-Rap
+Celebritys;Denzel Curry;Technik;90;;;US-Rap
+Celebritys;Drake;Hits;95;;;US-Rap
+Celebritys;50 Cent;Hits;92;;;US-Rap
+Celebritys;Jay-Z;Hits;97;;;US-Rap
+Celebritys;21 Savage;Hits;88;;;US-Rap
+Celebritys;Kid Cudi;Hits;89;;;US-Rap
+Celebritys;Pop Smoke;Hits;87;;;US-Rap
+Celebritys;Juice WRLD;Hits;91;;;US-Rap
+Celebritys;Lil Uzi Vert;Hits;89;;;US-Rap
+Celebritys;Kanye West;Produktion;97;;;US-Rap
+Celebritys;Dr. Dre;Produktion;97;;;US-Rap
+Celebritys;Travis Scott;Produktion;92;;;US-Rap
+Celebritys;Tyler the Creator;Produktion;94;;;US-Rap
+Celebritys;Missy Elliott;Produktion;96;;;US-Rap
+Celebritys;Mac Miller;Produktion;91;;;US-Rap
+Celebritys;Pharrell Williams;Produktion;95;;;US-Rap
+Celebritys;Lauryn Hill;Produktion;97;;;US-Rap
+Celebritys;Whitney Houston;Gesang;99;;;R&B
+Celebritys;Aretha Franklin;Gesang;99;;;R&B
+Celebritys;Mariah Carey;Gesang;98;;;R&B
+Celebritys;Céline Dion;Gesang;97;;;Pop
+Celebritys;Adele;Gesang;95;;;Pop
+Celebritys;Amy Winehouse;Gesang;96;;;R&B
+Celebritys;Stevie Wonder;Gesang;98;;;R&B
+Celebritys;Frank Sinatra;Gesang;97;;;Pop
+Celebritys;Freddie Mercury;Gesang;99;;;Pop
+Celebritys;John Lennon;Songwriting;98;;;Pop
+Celebritys;Paul McCartney;Songwriting;98;;;Pop
+Celebritys;Taylor Swift;Songwriting;95;;;Pop
+Celebritys;Billy Joel;Songwriting;94;;;Pop
+Celebritys;Ed Sheeran;Songwriting;91;;;Pop
+Celebritys;Michael Jackson;Performance;99;;;Pop
+Celebritys;Prince;Performance;99;;;R&B
+Celebritys;Beyoncé;Performance;98;;;R&B
+Celebritys;Elvis Presley;Performance;98;;;Pop
+Celebritys;Madonna;Performance;97;;;Pop
+Celebritys;Bruno Mars;Performance;95;;;R&B
+Celebritys;Lady Gaga;Performance;96;;;Pop
+Celebritys;The Weeknd;Performance;95;;;R&B
+Celebritys;Rihanna;Performance;95;;;R&B
+Celebritys;Elton John;Instrumente;97;;;Pop
+Celebritys;David Bowie;Instrumente;98;;;Pop
+Celebritys;Quincy Jones;Produktion;99;;;Pop
+Celebritys;Daft Punk;Produktion;97;;;Pop
+Celebritys;Timbaland;Produktion;95;;;R&B
+Celebritys;Max Martin;Produktion;96;;;Pop
+Celebritys;Avicii;Produktion;94;;;Pop
+Celebritys;David Guetta;Produktion;92;;;Pop
+Celebritys;Usher;Gesang;95;;;R&B
+Celebritys;Chris Brown;Songwriting;94;;;R&B
+Celebritys;Frank Ocean;Performance;93;;;R&B
+Celebritys;SZA;Produktion;92;;;R&B
+Celebritys;Alicia Keys;Hits;91;;;R&B
+Celebritys;Mary J. Blige;Gesang;90;;;R&B
+Celebritys;Aaliyah;Songwriting;89;;;R&B
+Celebritys;Ne-Yo;Performance;88;;;R&B
+Celebritys;John Legend;Produktion;87;;;R&B
+Celebritys;Miguel;Hits;86;;;R&B
+Celebritys;Daniel Caesar;Gesang;95;;;R&B
+Celebritys;Giveon;Songwriting;94;;;R&B
+Celebritys;H.E.R.;Performance;93;;;R&B
+Celebritys;TLC;Produktion;92;;;R&B
+Celebritys;Destiny’s Child;Hits;91;;;R&B
+Celebritys;Janet Jackson;Gesang;90;;;R&B
+Celebritys;D’Angelo;Songwriting;89;;;R&B
+Celebritys;Erykah Badu;Performance;88;;;R&B
+Celebritys;Maxwell;Produktion;87;;;R&B
+Celebritys;PARTYNEXTDOOR;Hits;86;;;R&B
+Celebritys;Bad Bunny;Gesang;95;;;Pop
+Celebritys;BTS;Songwriting;94;;;Pop
+Celebritys;BLACKPINK;Performance;93;;;Pop
+Celebritys;Shakira;Produktion;92;;;Pop
+Celebritys;Dua Lipa;Hits;91;;;Pop
+Celebritys;Ariana Grande;Gesang;90;;;Pop
+Celebritys;Justin Bieber;Songwriting;89;;;Pop
+Celebritys;Billie Eilish;Performance;88;;;Pop
+Celebritys;Harry Styles;Produktion;87;;;Pop
+Celebritys;Selena Gomez;Hits;86;;;Pop
+Celebritys;Miley Cyrus;Gesang;95;;;Pop
+Celebritys;Olivia Rodrigo;Songwriting;94;;;Pop
+Celebritys;Doja Cat;Performance;93;;;Pop
+Celebritys;Edith Piaf;Produktion;92;;;Pop
+Celebritys;ABBA;Hits;91;;;Pop
+Celebritys;Coldplay;Gesang;90;;;Pop
+Celebritys;Queen;Songwriting;89;;;Pop
+Celebritys;Justin Timberlake;Performance;88;;;Pop
+Celebritys;Enrique Iglesias;Produktion;87;;;Pop
+Celebritys;Karol G;Hits;86;;;Pop
+Celebritys;J Balvin;Gesang;95;;;Pop
+Celebritys;Rosalía;Songwriting;94;;;Pop
+Celebritys;Post Malone;Performance;93;;;Pop
+Celebritys;Imagine Dragons;Produktion;92;;;Pop
+Celebritys;Sam Smith;Hits;91;;;Pop
+Apps;Clash Royale;Gaming;94;;;Handyspiele
+Apps;Clash of Clans;Gaming;86;;;Handyspiele
+Apps;Brawl Stars;Gaming;90;;;Handyspiele
+Apps;Candy Crush;Gaming;97;;;Handyspiele
+Apps;Subway Surfers;Gaming;90;;;Handyspiele
+Apps;Temple Run;Gaming;93;;;Handyspiele
+Apps;Pokémon GO;Gaming;83;;;Handyspiele
+Apps;Among Us;Gaming;88;;;Handyspiele
+Apps;Roblox;Gaming;93;;;Handyspiele
+Apps;PUBG Mobile;Gaming;88;;;Handyspiele
+Apps;Free Fire;Gaming;93;;;Handyspiele
+Apps;Genshin Impact;Gaming;88;;;Handyspiele
+Apps;Monopoly GO;Gaming;92;;;Handyspiele
+Apps;Geometry Dash;Gaming;84;;;Handyspiele
+Apps;Angry Birds;Gaming;89;;;Handyspiele
+Apps;Fruit Ninja;Gaming;96;;;Handyspiele
+Apps;Hay Day;Gaming;82;;;Handyspiele
+Apps;Mobile Legends;Gaming;96;;;Handyspiele
+Apps;Call of Duty Mobile;Gaming;91;;;Handyspiele
+Apps;Honkai Star Rail;Gaming;95;;;Handyspiele
+Apps;Marvel Snap;Gaming;97;;;Handyspiele
+Apps;8 Ball Pool;Gaming;87;;;Handyspiele
+Apps;Instagram;Community;91;;;Social Media
+Apps;TikTok;Community;95;;;Social Media
+Apps;YouTube;Community;86;;;Social Media
+Apps;Snapchat;Community;94;;;Social Media
+Apps;Reddit;Community;82;;;Social Media
+Apps;Discord;Community;90;;;Social Media
+Apps;Facebook;Community;98;;;Social Media
+Apps;Threads;Community;87;;;Social Media
+Apps;X;Community;88;;;Social Media
+Apps;Pinterest;Community;86;;;Social Media
+Apps;Twitch;Community;90;;;Social Media
+Apps;WhatsApp;Community;82;;;Social Media
+Apps;Telegram;Community;89;;;Social Media
+Apps;BeReal;Community;94;;;Social Media
+Apps;Tumblr;Community;84;;;Social Media
+Apps;LinkedIn;Community;93;;;Social Media
+Apps;WeChat;Community;98;;;Social Media
+Apps;LINE;Community;86;;;Social Media
+Apps;Signal;Community;95;;;Social Media
+Apps;Bluesky;Community;86;;;Social Media
+Apps;Mastodon;Community;94;;;Social Media
+Apps;Kick;Community;97;;;Social Media
+Videospiele;God of War;Action;92;;;PlayStation
+Videospiele;The Last of Us;Action;86;;;PlayStation
+Videospiele;Uncharted 4;Action;90;;;PlayStation
+Videospiele;Ghost of Tsushima;Action;86;;;PlayStation
+Videospiele;Bloodborne;Action;86;;;PlayStation
+Videospiele;Spider-Man;Action;93;;;PlayStation
+Videospiele;Horizon Zero Dawn;Action;90;;;PlayStation
+Videospiele;Gran Turismo 7;Action;94;;;PlayStation
+Videospiele;Ratchet & Clank;Action;85;;;PlayStation
+Videospiele;Astro Bot;Action;86;;;PlayStation
+Videospiele;Shadow of the Colossus;Action;89;;;PlayStation
+Videospiele;Final Fantasy VII Remake;Action;98;;;PlayStation
+Videospiele;Halo 3;Action;88;;;Xbox
+Videospiele;Forza Horizon 5;Action;87;;;Xbox
+Videospiele;Gears 5;Action;86;;;Xbox
+Videospiele;Fable;Action;91;;;Xbox
+Videospiele;Starfield;Action;85;;;Xbox
+Videospiele;Sea of Thieves;Action;97;;;Xbox
+Videospiele;Hi-Fi Rush;Action;83;;;Xbox
+Videospiele;Pentiment;Action;89;;;Xbox
+Videospiele;Ori and the Will of the Wisps;Action;82;;;Xbox
+Videospiele;Sunset Overdrive;Action;93;;;Xbox
+Videospiele;Psychonauts 2;Action;97;;;Xbox
+Videospiele;State of Decay 2;Action;90;;;Xbox
+Videospiele;Clash Royale;Casual;94;;;Mobile
+Videospiele;Brawl Stars;Casual;83;;;Mobile
+Videospiele;Pokémon GO;Casual;89;;;Mobile
+Videospiele;Subway Surfers;Casual;83;;;Mobile
+Videospiele;Candy Crush;Casual;87;;;Mobile
+Videospiele;Geometry Dash;Casual;96;;;Mobile
+Videospiele;Genshin Impact;Casual;87;;;Mobile
+Videospiele;PUBG Mobile;Casual;91;;;Mobile
+Videospiele;Free Fire;Casual;96;;;Mobile
+Videospiele;Monument Valley;Casual;92;;;Mobile
+Videospiele;Angry Birds;Casual;95;;;Mobile
+Videospiele;Hay Day;Casual;98;;;Mobile
+Videospiele;Counter-Strike 2;PC;98;;;Steam-Hits
+Videospiele;Dota 2;PC;95;;;Steam-Hits
+Videospiele;Elden Ring;PC;89;;;Steam-Hits
+Videospiele;Baldur’s Gate 3;PC;84;;;Steam-Hits
+Videospiele;Terraria;PC;84;;;Steam-Hits
+Videospiele;Stardew Valley;PC;97;;;Steam-Hits
+Videospiele;Hades;PC;95;;;Steam-Hits
+Videospiele;Portal 2;PC;88;;;Steam-Hits
+Videospiele;Half-Life 2;PC;98;;;Steam-Hits
+Videospiele;Cyberpunk 2077;PC;91;;;Steam-Hits
+Videospiele;Rust;PC;88;;;Steam-Hits
+Videospiele;Garry’s Mod;PC;85;;;Steam-Hits
+Videospiele;Left 4 Dead 2;PC;94;;;Steam-Hits
+Videospiele;Hollow Knight;PC;84;;;Steam-Hits
+Videospiele;Team Fortress 2;PC;93;;;Steam-Hits
+Videospiele;Slay the Spire;PC;82;;;Steam-Hits
+Videospiele;Disco Elysium;PC;88;;;Steam-Hits
+Videospiele;The Witcher 3;PC;95;;;Steam-Hits
+Superkräfte;Teleportation;Mobilität;95;;;
+Superkräfte;Fliegen;Mobilität;96;;;
+Superkräfte;Supertempo;Mobilität;89;;;
+Superkräfte;Portale;Mobilität;93;;;
+Superkräfte;Schwerkraftkontrolle;Mobilität;96;;;
+Superkräfte;Durch Wände gehen;Mobilität;83;;;
+Superkräfte;Dimensionensprung;Mobilität;90;;;
+Superkräfte;Zeitlupe;Mobilität;88;;;
+Superkräfte;Gedankenlesen;Mental;95;;;
+Superkräfte;Gedankenkontrolle;Mental;89;;;
+Superkräfte;Zukunft sehen;Mental;92;;;
+Superkräfte;Erinnerungen verändern;Mental;91;;;
+Superkräfte;Illusionen;Mental;86;;;
+Superkräfte;Tierkommunikation;Mental;83;;;
+Superkräfte;Traumwandeln;Mental;85;;;
+Superkräfte;Sprachen sofort lernen;Mental;85;;;
+Superkräfte;Superkraft;Kampf;92;;;
+Superkräfte;Feuerkontrolle;Kampf;86;;;
+Superkräfte;Eiskontrolle;Kampf;91;;;
+Superkräfte;Blitzkontrolle;Kampf;83;;;
+Superkräfte;Telekinese;Kampf;86;;;
+Superkräfte;Schallwellen;Kampf;95;;;
+Superkräfte;Metallkontrolle;Kampf;88;;;
+Superkräfte;Schattenkontrolle;Kampf;97;;;
+Superkräfte;Unsichtbarkeit;Utility;96;;;
+Superkräfte;Heilung;Utility;96;;;
+Superkräfte;Gestaltwandlung;Utility;94;;;
+Superkräfte;Klonen;Utility;92;;;
+Superkräfte;Zeit anhalten;Utility;89;;;
+Superkräfte;Materie erschaffen;Utility;84;;;
+Superkräfte;Glück manipulieren;Utility;91;;;
+Superkräfte;Unendlicher Stauraum;Utility;83;;;
+Superkräfte;Pflanzenwachstum;Utility;86;;;
+Superkräfte;Wasseratmung;Utility;89;;;
+Superkräfte;Größenwechsel;Utility;97;;;
+Superkräfte;Technopathie;Utility;86;;;
+Superkräfte;Schmerz absorbieren;Utility;83;;;
+Superkräfte;Wetterkontrolle;Utility;86;;;
+Superkräfte;Magnetismus;Utility;89;;;
+Superkräfte;Lichtkontrolle;Utility;82;;;
+Superkräfte;Elastizität;Utility;86;;;
+Superkräfte;Regeneration;Utility;94;;;
+Superkräfte;Energie speichern;Utility;89;;;
+Superkräfte;Geräusche kopieren;Utility;97;;;
+Superkräfte;Gegenstände beleben;Utility;88;;;
+Superkräfte;Farbwechsel;Utility;87;;;
+Superkräfte;Temperaturkontrolle;Utility;85;;;
+Superkräfte;Unendliche Ausdauer;Utility;92;;;
+Sandwich;Brioche;Brot;89;;;
+Sandwich;Ciabatta;Brot;97;;;
+Sandwich;Sauerteig;Brot;88;;;
+Sandwich;Baguette;Brot;94;;;
+Sandwich;Sesambrötchen;Brot;89;;;
+Sandwich;Vollkornbrot;Brot;95;;;
+Sandwich;Focaccia;Brot;98;;;
+Sandwich;Kartoffelbrötchen;Brot;97;;;
+Sandwich;Rindfleisch;Protein;93;;;
+Sandwich;Hähnchen;Protein;97;;;
+Sandwich;Falafel;Protein;86;;;
+Sandwich;Thunfisch;Protein;95;;;
+Sandwich;Pastrami;Protein;84;;;
+Sandwich;Tofu;Protein;87;;;
+Sandwich;Spiegelei;Protein;82;;;
+Sandwich;Pulled Beef;Protein;91;;;
+Sandwich;Lachs;Protein;92;;;
+Sandwich;Halloumi;Protein;85;;;
+Sandwich;Veggie Patty;Protein;96;;;
+Sandwich;Truthahn;Protein;82;;;
+Sandwich;Cheddar;Käse;89;;;
+Sandwich;Gouda;Käse;94;;;
+Sandwich;Mozzarella;Käse;89;;;
+Sandwich;Emmentaler;Käse;96;;;
+Sandwich;Feta;Käse;97;;;
+Sandwich;Provolone;Käse;92;;;
+Sandwich;Blauschimmelkäse;Käse;89;;;
+Sandwich;Tomate;Gemüse;88;;;
+Sandwich;Salat;Gemüse;94;;;
+Sandwich;Gurke;Gemüse;84;;;
+Sandwich;Rote Zwiebel;Gemüse;98;;;
+Sandwich;Avocado;Gemüse;83;;;
+Sandwich;Rucola;Gemüse;89;;;
+Sandwich;Jalapeños;Gemüse;82;;;
+Sandwich;Paprika;Gemüse;87;;;
+Sandwich;Pilze;Gemüse;92;;;
+Sandwich;Krautsalat;Gemüse;87;;;
+Sandwich;Essiggurken;Gemüse;95;;;
+Sandwich;Mayo;Sauce;86;;;
+Sandwich;Ketchup;Sauce;96;;;
+Sandwich;Senf;Sauce;83;;;
+Sandwich;BBQ Sauce;Sauce;95;;;
+Sandwich;Aioli;Sauce;98;;;
+Sandwich;Pesto;Sauce;88;;;
+Sandwich;Chilisauce;Sauce;83;;;
+Sandwich;Honigsenf;Sauce;89;;;
+Sandwich;Trüffelmayo;Sauce;98;;;
+Sandwich;Burgersauce;Sauce;88;;;
+Sandwich;Röstzwiebeln;Extra;94;;;
+Sandwich;Kartoffelchips;Extra;86;;;
+Sandwich;Oliven;Extra;85;;;
+Sandwich;Ananas;Extra;92;;;
+Sandwich;Spinat;Extra;82;;;
+Sandwich;Basilikum;Extra;92;;;
+Sandwich;Karamellisierte Zwiebeln;Extra;97;;;
+Burger;Brioche;Brot;89;;;
+Burger;Ciabatta;Brot;97;;;
+Burger;Sauerteig;Brot;88;;;
+Burger;Baguette;Brot;94;;;
+Burger;Sesambrötchen;Brot;89;;;
+Burger;Vollkornbrot;Brot;95;;;
+Burger;Focaccia;Brot;98;;;
+Burger;Kartoffelbrötchen;Brot;97;;;
+Burger;Rindfleisch;Protein;93;;;
+Burger;Hähnchen;Protein;97;;;
+Burger;Falafel;Protein;86;;;
+Burger;Thunfisch;Protein;95;;;
+Burger;Pastrami;Protein;84;;;
+Burger;Tofu;Protein;87;;;
+Burger;Spiegelei;Protein;82;;;
+Burger;Pulled Beef;Protein;91;;;
+Burger;Lachs;Protein;92;;;
+Burger;Halloumi;Protein;85;;;
+Burger;Veggie Patty;Protein;96;;;
+Burger;Truthahn;Protein;82;;;
+Burger;Cheddar;Käse;89;;;
+Burger;Gouda;Käse;94;;;
+Burger;Mozzarella;Käse;89;;;
+Burger;Emmentaler;Käse;96;;;
+Burger;Feta;Käse;97;;;
+Burger;Provolone;Käse;92;;;
+Burger;Blauschimmelkäse;Käse;89;;;
+Burger;Tomate;Gemüse;88;;;
+Burger;Salat;Gemüse;94;;;
+Burger;Gurke;Gemüse;84;;;
+Burger;Rote Zwiebel;Gemüse;98;;;
+Burger;Avocado;Gemüse;83;;;
+Burger;Rucola;Gemüse;89;;;
+Burger;Jalapeños;Gemüse;82;;;
+Burger;Paprika;Gemüse;87;;;
+Burger;Pilze;Gemüse;92;;;
+Burger;Krautsalat;Gemüse;87;;;
+Burger;Essiggurken;Gemüse;95;;;
+Burger;Mayo;Sauce;86;;;
+Burger;Ketchup;Sauce;96;;;
+Burger;Senf;Sauce;83;;;
+Burger;BBQ Sauce;Sauce;95;;;
+Burger;Aioli;Sauce;98;;;
+Burger;Pesto;Sauce;88;;;
+Burger;Chilisauce;Sauce;83;;;
+Burger;Honigsenf;Sauce;89;;;
+Burger;Trüffelmayo;Sauce;98;;;
+Burger;Burgersauce;Sauce;88;;;
+Burger;Röstzwiebeln;Extra;94;;;
+Burger;Kartoffelchips;Extra;86;;;
+Burger;Oliven;Extra;85;;;
+Burger;Ananas;Extra;92;;;
+Burger;Spinat;Extra;82;;;
+Burger;Basilikum;Extra;92;;;
+Burger;Karamellisierte Zwiebeln;Extra;97;;;
