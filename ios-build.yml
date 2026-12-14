@@ -12,6 +12,10 @@ on:
       - 'style.css'
       - 'sw.js'
       - 'native/**'
+      - 'package.json'
+      - 'prepare-web.cjs'
+      - 'index.html'
+      - 'candidates.js'
   workflow_dispatch:
 
 permissions:
@@ -44,7 +48,11 @@ jobs:
         run: npx cap sync ios
 
       - name: StoreKit integrieren
-        run: node native/install-store.cjs
+        run: |
+          node native/install-store.cjs
+          /usr/libexec/PlistBuddy -c "Add :GADApplicationIdentifier string ca-app-pub-3940256099942544~1458002511" ios/App/App/Info.plist
+          grep -q ArenaStorePlugin ios/App/App/AppDelegate.swift
+          grep -q ArenaBridgeViewController ios/App/App/Base.lproj/Main.storyboard
 
       - name: Neues App-Icon integrieren
         run: |
