@@ -11,7 +11,10 @@ function applyEntitlement(active){entitlementKnown=true;premium=active===true;en
 async function refreshStore(){const api=store();if(!api)return;try{const r=await api.status();storeAvailable=r.available===true;storePrice=r.price||'';applyEntitlement(r.premium)}catch{storeAvailable=false;if(screen!=='play')render()}}
 async function storeAction(action){const api=store();if(!api||storeBusy)return;storeBusy=true;storeMessage='';render();try{const r=await api[action]();applyEntitlement(r.premium);storeMessage=r.premium?'Premium ist aktiv.':r.state==='pending'?'Kauf wartet auf Bestätigung.':r.state==='cancelled'?'Kauf abgebrochen.':'Kein aktiver Premium-Kauf gefunden.'}catch{storeMessage='Vorgang fehlgeschlagen. Bitte erneut versuchen.'}finally{storeBusy=false;render()}}
 
-// AdMob: official Google iOS test IDs only. No ads on web or for unknown entitlements.
+// AdMob: production IDs configured; test ad unit remains mandatory until release.
+const ADMOB_TEST_MODE=true;
+const ADMOB_IOS_UNIT='ca-app-pub-5349667828633930/9607359170';
+const ADMOB_TEST_UNIT='ca-app-pub-3940256099942544/4411468910';
 const ads=()=>window.Capacitor?.isNativePlatform?.()&&window.Capacitor?.Plugins?.AdMob;
 let adReady=false, adBusy=false, consentTask=null, privacyRequired=false;
 async function prepareAds(){
@@ -23,10 +26,12 @@ async function prepareAds(){
     if(info.isConsentFormAvailable && !info.canRequestAds) info=await api.showConsentForm();
     privacyRequired=info.privacyOptionsRequirementStatus==='REQUIRED';
     if(!info.canRequestAds)return false;
-    await api.initialize({initializeForTesting:true});
+    await api.initialize({initializeForTesting:ADMOB_TEST_MODE});
     adReady=true;return true;
   }catch{return false}})();
-  return consentTask;
+  const ready=await consentTask;
+  if(!ready)consentTask=null;
+  return ready;
 }
 async function privacyOptions(){
   try{await ads()?.showPrivacyOptionsForm();}catch{alert('Datenschutzoptionen derzeit nicht verfügbar.');}
@@ -39,8 +44,8 @@ async function leaveResults(){
   try{
     if(completed&&!g.adAttempted){
       g.adAttempted=true;persist();
-      if(!premium&&entitlementKnown&&adReady&&ads()){
-        await ads().prepareInterstitial({adId:'ca-app-pub-3940256099942544/4411468910',isTesting:true});
+      if(!premium&&entitlementKnown&&ads()&&navigator.onLine!==false&&adReady){
+        await ads().prepareInterstitial({adId:ADMOB_TEST_MODE?ADMOB_TEST_UNIT:ADMOB_IOS_UNIT,isTesting:ADMOB_TEST_MODE});
         if(!premium&&entitlementKnown)await ads().showInterstitial();
       }
     }
@@ -143,4 +148,4 @@ if(el("team-size"))el("team-size").onchange=()=>{teamSize=+el("team-size").value
 }
 render();setInterval(tick,200);if(g?.stage==='loading')reveal();if(g?.stage==='intro')intro();if(g?.stage==='gift-spin')giftReveal();if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
 
-if(store()){store().addListener('entitlementChanged',()=>refreshStore()).catch(()=>{});refreshStore().then(()=>prepareAds()).then(()=>{if(screen!=='play')render()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshStore()});}
+if(store()){store().addListener('entitlementChanged',()=>refreshStore()).catch(()=>{});refreshStore().then(()=>prepareAds()).then(()=>{if(screen!=='play')render()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshStore().then(()=>prepareAds()).then(()=>{if(screen!=='play')render()})});}
