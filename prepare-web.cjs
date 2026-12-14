@@ -1,0 +1,11 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const out = path.join(__dirname, 'www');
+fs.rmSync(out, { recursive: true, force: true });
+fs.mkdirSync(out, { recursive: true });
+for (const name of ['index.html','game.js','candidates.js','style.css','manifest.json','sw.js','icon-192.png','icon-512.png']) fs.copyFileSync(path.join(__dirname,name),path.join(out,name));
+for (const name of ['images','bildnachweise.html']) if (fs.existsSync(path.join(__dirname,name))) fs.cpSync(path.join(__dirname,name),path.join(out,name),{recursive:true});
+const game = path.join(out,'game.js');
+const source = fs.readFileSync(game,'utf8');
+fs.writeFileSync(game,source.replace("if('serviceWorker'in navigator&&location.protocol!=='file:')", "if(!window.Capacitor?.isNativePlatform?.()&&'serviceWorker'in navigator&&location.protocol!=='file:')"));
+console.log('Web assets prepared.');

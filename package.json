@@ -1,0 +1,18 @@
+{
+  "name": "auction-arena",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node prepare-web.cjs",
+    "ios:add": "npm run build && cap add ios",
+    "ios:sync": "npm run build && cap sync ios",
+    "ios:open": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
