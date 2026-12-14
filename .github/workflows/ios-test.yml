@@ -1,0 +1,39 @@
+name: Auction Arena iOS Test
+
+on:
+  push:
+    branches:
+      - ios-release
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Quellcode laden
+        uses: actions/checkout@v4
+
+      - name: Node.js installieren
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Capacitor installieren
+        run: npm install
+
+      - name: App vorbereiten
+        run: npm run build
+
+      - name: Capacitor pruefen
+        run: npx cap --version
+
+      - name: Web-Dateien pruefen
+        run: |
+          test -f www/index.html
+          test -f www/game.js
+          test -f www/candidates.js
+          ls -la www
