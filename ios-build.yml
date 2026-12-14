@@ -1,0 +1,108 @@
+name: Auction Arena iOS Build
+
+on:
+  push:
+    branches:
+      - ios-release
+    paths:
+      - '.github/workflows/ios-build.yml'
+      - 'icon-*.png'
+      - 'splash.png'
+      - 'game.js'
+      - 'style.css'
+      - 'sw.js'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios-build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Quellcode laden
+        uses: actions/checkout@v4
+
+      - name: Node.js installieren
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Capacitor installieren
+        run: npm install
+
+      - name: App vorbereiten
+        run: npm run build
+
+      - name: iOS-Projekt erstellen
+        run: npx cap add ios
+
+      - name: iOS synchronisieren
+        run: npx cap sync ios
+
+      - name: Neues App-Icon integrieren
+        run: |
+          ICON_DIR="ios/App/App/Assets.xcassets/AppIcon.appiconset"
+          mkdir -p "$ICON_DIR"
+          cp icon-1024.png "$ICON_DIR/AppIcon.png"
+          cat > "$ICON_DIR/Contents.json" <<'EOF'
+          {
+            "images": [
+              {
+                "filename": "AppIcon.png",
+                "idiom": "universal",
+                "platform": "ios",
+                "size": "1024x1024"
+              }
+            ],
+            "info": {
+              "author": "xcode",
+              "version": 1
+            }
+          }
+          EOF
+      - name: Startbildschirm integrieren
+        run: |
+          SPLASH_DIR="ios/App/App/Assets.xcassets/Splash.imageset"
+          mkdir -p "$SPLASH_DIR"
+          cp splash.png "$SPLASH_DIR/Splash.png"
+          cat > "$SPLASH_DIR/Contents.json" <<'EOF'
+          {
+            "images": [
+              {
+                "filename": "Splash.png",
+                "idiom": "universal"
+              }
+            ],
+            "info": {
+              "author": "xcode",
+              "version": 1
+            }
+          }
+          EOF
+      - name: Native iOS-App kompilieren
+        run: |
+          xcodebuild \
+            -project ios/App/App.xcodeproj \
+            -scheme App \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: iOS-App bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: Auction-Arena-iOS-Simulator
+          path: build/Build/Products/Debug-iphonesimulator/App.app
+          if-no-files-found: error
+
+      - name: iOS-Quellcode bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: Auction-Arena-iOS-Projekt
+          path: ios/
