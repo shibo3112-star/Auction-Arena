@@ -11,6 +11,7 @@ on:
       - 'game.js'
       - 'style.css'
       - 'sw.js'
+      - 'native/**'
   workflow_dispatch:
 
 permissions:
@@ -41,6 +42,9 @@ jobs:
 
       - name: iOS synchronisieren
         run: npx cap sync ios
+
+      - name: StoreKit integrieren
+        run: node native/install-store.cjs
 
       - name: Neues App-Icon integrieren
         run: |
