@@ -6,6 +6,7 @@ on:
       - ios-release
     paths:
       - '.github/workflows/ios-build.yml'
+      - 'icon-*.png'
   workflow_dispatch:
 
 permissions:
@@ -25,9 +26,6 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Xcode pruefen
-        run: xcodebuild -version
-
       - name: Capacitor installieren
         run: npm install
 
@@ -39,6 +37,28 @@ jobs:
 
       - name: iOS synchronisieren
         run: npx cap sync ios
+
+      - name: Neues App-Icon integrieren
+        run: |
+          ICON_DIR="ios/App/App/Assets.xcassets/AppIcon.appiconset"
+          mkdir -p "$ICON_DIR"
+          cp icon-1024.png "$ICON_DIR/AppIcon.png"
+          cat > "$ICON_DIR/Contents.json" <<'EOF'
+          {
+            "images": [
+              {
+                "filename": "AppIcon.png",
+                "idiom": "universal",
+                "platform": "ios",
+                "size": "1024x1024"
+              }
+            ],
+            "info": {
+              "author": "xcode",
+              "version": 1
+            }
+          }
+          EOF
 
       - name: Native iOS-App kompilieren
         run: |
