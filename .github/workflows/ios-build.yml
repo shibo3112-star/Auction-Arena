@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/ios-build.yml'
       - 'icon-*.png'
+      - 'splash.png'
   workflow_dispatch:
 
 permissions:
@@ -59,7 +60,25 @@ jobs:
             }
           }
           EOF
-
+      - name: Startbildschirm integrieren
+        run: |
+          SPLASH_DIR="ios/App/App/Assets.xcassets/Splash.imageset"
+          mkdir -p "$SPLASH_DIR"
+          cp splash.png "$SPLASH_DIR/Splash.png"
+          cat > "$SPLASH_DIR/Contents.json" <<'EOF'
+          {
+            "images": [
+              {
+                "filename": "Splash.png",
+                "idiom": "universal"
+              }
+            ],
+            "info": {
+              "author": "xcode",
+              "version": 1
+            }
+          }
+          EOF
       - name: Native iOS-App kompilieren
         run: |
           xcodebuild \
