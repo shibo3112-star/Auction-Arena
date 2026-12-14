@@ -1,0 +1,66 @@
+name: Auction Arena iOS Build
+
+on:
+  push:
+    branches:
+      - ios-release
+    paths:
+      - '.github/workflows/ios-build.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios-build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Quellcode laden
+        uses: actions/checkout@v4
+
+      - name: Node.js installieren
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Xcode pruefen
+        run: xcodebuild -version
+
+      - name: Capacitor installieren
+        run: npm install
+
+      - name: App vorbereiten
+        run: npm run build
+
+      - name: iOS-Projekt erstellen
+        run: npx cap add ios
+
+      - name: iOS synchronisieren
+        run: npx cap sync ios
+
+      - name: Native iOS-App kompilieren
+        run: |
+          xcodebuild \
+            -project ios/App/App.xcodeproj \
+            -scheme App \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: iOS-App bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: Auction-Arena-iOS-Simulator
+          path: build/Build/Products/Debug-iphonesimulator/App.app
+          if-no-files-found: error
+
+      - name: iOS-Quellcode bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: Auction-Arena-iOS-Projekt
+          path: ios/
